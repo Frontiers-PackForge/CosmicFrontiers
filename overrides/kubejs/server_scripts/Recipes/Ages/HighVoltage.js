@@ -325,8 +325,8 @@ ServerEvents.recipes(event => {
     event.shaped('cosmiccore:conversion_complex', ['ABA', 'CDE', 'FGF'], { A: '#gtceu:circuits/ev', B: 'gtceu:hv_electric_piston', C: 'gtceu:hv_robot_arm', D: 'cosmiccore:lightweight_stainless_steel_casing', E: 'gtceu:hv_fluid_regulator', F: 'gtceu:kanthal_single_cable', G: 'cosmiccore:refractory_structural_casing' })
     event.shaped('cosmiccore:fractional_condenser', ['ABA', 'BCB', 'DDD'], { A: 'gtceu:micro_processor_assembly', B: 'cosmiccore:lightweight_stainless_steel_casing', C: 'gtceu:hv_fluid_regulator', D: 'cosmiccore:refractory_structural_casing' })
     event.shaped('cosmiccore:steam_cracking_furnace', ['ABA', 'ACA', 'DDD'], { A: 'gtceu:cupronickel_coil_block', B: '#gtceu:circuits/ev', C: 'cosmiccore:lightweight_stainless_steel_casing', D: 'cosmiccore:refractory_structural_casing' })
-    event.shaped('cosmiccore:desalter', ['ABA', 'BCB', 'DDD'], { A: 'cosmiccore:lightweight_stainless_steel_casing', B: '#gtceu:circuits/hv', C: 'gtceu:hsla_steel_frame', D: 'cosmiccore:refractory_structural_casing' })
-    event.shaped('cosmiccore:phase_separator', ['ABA', 'BCB', 'BDB'], { A: 'cosmiccore:lightweight_stainless_steel_casing', B: 'cosmiccore:refractory_structural_casing', C: 'gtceu:hsla_steel_frame', D: '#gtceu:circuits/hv' })
+    event.shaped('cosmiccore:desalter', ['ABA', 'BCB', 'DDD'], { A: 'cosmiccore:lightweight_stainless_steel_casing', B: '#gtceu:circuits/hv', C: 'gtceu:black_steel_frame', D: 'cosmiccore:refractory_structural_casing' })
+    event.shaped('cosmiccore:phase_separator', ['ABA', 'BCB', 'BDB'], { A: 'cosmiccore:lightweight_stainless_steel_casing', B: 'cosmiccore:refractory_structural_casing', C: 'gtceu:black_steel_frame', D: '#gtceu:circuits/hv' })
 
 
     event.shaped('cosmiccore:hephaestus_cauldron', ['ABA', 'ACA', 'DDD'], { A: 'gtceu:double_titanium_plate', B: '#gtceu:circuits/ev', C: 'cosmiccore:alloy_blasting_kiln', D: 'gtceu:high_temperature_smelting_casing' })
