@@ -33,7 +33,7 @@ ServerEvents.recipes(event => {
         .EUt(GTValues.V[GTValues.HV], 2)
 
     event.recipes.gtceu.distillation_tower('frontiers:lean_amine_solution')
-        .inputFluids(['4000x cosmiccore:rich_amine_solution', '1000x gtceu:steam'])
+        .inputFluids('4000x cosmiccore:rich_amine_solution')
         .outputFluids(['3600x cosmiccore:lean_amine_solution', '800x cosmiccore:acidic_gases', '600x cosmiccore:sour_process_water'])
         .duration(200)
         .EUt(GTValues.V[GTValues.HV], 2)

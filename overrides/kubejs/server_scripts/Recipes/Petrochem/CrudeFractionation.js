@@ -51,7 +51,6 @@ ServerEvents.recipes(event => {
     event.recipes.cosmiccore.vacuum_distillation('frontiers:petrochem/atmospheric_residue_vacuum_distillation')
         .inputFluids('8000x cosmiccore:atmospheric_residue')
         .outputFluids(['4400x cosmiccore:vacuum_gas_oils', '1200x cosmiccore:waxy_distillates', '2400x cosmiccore:vacuum_residuals'])
-        .circuit(20)
         .duration(250)
         .EUt(GTValues.V[GTValues.HV], 2)
 })
