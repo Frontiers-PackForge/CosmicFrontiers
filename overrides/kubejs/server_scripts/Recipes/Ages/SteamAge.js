@@ -1,5 +1,3 @@
-
-
 ServerEvents.compostableRecipes(event => {
     event.add(Item.of('legendarysurvivaloverhaul:ice_fern_seeds'), 0.3)
     event.add(Item.of('legendarysurvivaloverhaul:sun_fern_seeds'), 0.3)
@@ -27,15 +25,15 @@ ServerEvents.recipes(event => {
     event.shaped('cosmiccore:simple_rebreather_module', [' A ', 'ABA', 'BCB'], { A: 'minecraft:string', B: 'minecraft:paper', C: 'gtceu:charcoal_dust' })
     event.shaped('cosmiccore:hearth_plate', ['AAA', 'BBB'], { A: 'gtceu:wrought_iron_plate', B: 'minecraft:smooth_quartz_slab' })
     event.shaped('4x cosmiccore:lv_cogwork_magicapacitor', ['ABA', 'CDC', 'ABA'], { A: 'gtceu:steel_plate', B: 'malum:mnemonic_fragment', C: 'gtceu:tempered_iesnium_foil', D: 'cosmiccore:overloaded_pearls' })
-    event.shaped('8x gtceu:compressed_coke_clay', ['ABA', 'ACA', 'ADA'], { A: 'minecraft:clay_ball', B: 'farmersdelight:straw', C: 'gtceu:brick_wooden_form', D: 'minecraft:sand' })
+    event.shaped('8x gtceu:compressed_coke_clay', ['ABA', 'ACA', 'ADA'], { A: 'minecraft:clay_ball', B: 'farmersdelight:straw', C: 'gtceu:brick_wooden_form', D: '#c:sands' })
     event.shaped('gtceu:coke_oven_bricks', ['ABA', 'BCB', 'ABA'], { A: 'gtceu:coke_oven_brick', B: 'create:andesite_alloy', C: 'minecraft:mud_bricks' })
     event.shaped('gtceu:lv_machine_casing', ['ABA', 'CDC', 'ACA'], { A: 'cosmiccore:riveted_straps', B: 'cosmiccore:lv_cogwork_magicapacitor', C: 'cosmiccore:lv_cladding', D: 'cosmiccore:lv_modular_frameworks' })
     event.shaped('gtceu:lv_machine_hull', ['ABA', 'CDC', 'AEA'], { A: 'gtceu:bronze_foil', B: 'gtceu:steel_plate', C: 'gtceu:tin_single_cable', D: 'gtceu:lv_machine_casing', E: 'gtceu:small_steel_spring' })
     event.shaped('cosmiccore:sturdy_plates', ['ABA', 'BCB', 'ABA'], { A: 'gtceu:double_wrought_iron_plate', B: 'gtceu:andesite_alloy_plate', C: '#minecraft:wooden_slabs' })
     event.shaped('gtceu:programmed_circuit', ['A'], { A: 'gtceu:vacuum_tube' })
-    event.recipes.create.compacting('cosmiccore:creosote_grease', [Fluid.of('gtceu:creosote', 1000), 'minecraft:sand'])
+    event.recipes.create.compacting('cosmiccore:creosote_grease', [Fluid.of('gtceu:creosote', 1000), Ingredient.of('#c:sands')])
     event.shaped('4x create:andesite_alloy', ['ABA', 'BCB', 'ABA'], { A: 'minecraft:iron_nugget', B: 'cosmiccore:weak_binding_putty', C: 'minecraft:andesite' })
-    event.shapeless('4x cosmiccore:weak_binding_putty', ['minecraft:dried_kelp', 'minecraft:sand', 'minecraft:clay_ball'])
+    event.shapeless('4x cosmiccore:weak_binding_putty', ['minecraft:dried_kelp', '#c:sands', 'minecraft:clay_ball'])
     event.recipes.create.mixing(Item.of('create:andesite_alloy', 4), [Item.of('cosmiccore:weak_binding_putty', 2), Item.of('minecraft:iron_nugget', 2), 'minecraft:andesite']).heated()
     event.shaped('2x gtceu:wood_plate', ['A', 'B'], { A: '#gtceu:crafting_tools/saw', B: '#minecraft:wooden_slabs' })
     event.shaped('gtceu:bronze_brick_casing', ['AAA', 'ABA', 'CCC'], { A: 'gtceu:bronze_plate', B: '#gtceu:crafting_tools/hammer', C: 'gtceu:coke_oven_bricks' })
@@ -203,7 +201,7 @@ ServerEvents.recipes(event => {
         .itemOutputs('gtceu:steel_block')
         .duration(6480)
     event.recipes.gtceu.mixer('frontiers:creosote_grease')
-        .itemInputs('minecraft:sand')
+        .itemInputs('#c:sands')
         .itemOutputs('cosmiccore:creosote_grease')
         .inputFluids('1000x gtceu:creosote')
         .EUt(16, 1)
@@ -737,150 +735,4 @@ ServerEvents.recipes(event => {
             ]
         ).id(`cosmicfrontiers:sharestone_recoloring/${color}`)
     })
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 })
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
