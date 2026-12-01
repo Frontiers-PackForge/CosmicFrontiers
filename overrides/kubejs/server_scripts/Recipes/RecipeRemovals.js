@@ -21,6 +21,9 @@ RecipeViewerEvents.removeCategories(event => {
     event.remove('create:fan_blasting')
     event.remove('create:fan_smoking')
     event.remove('enderio:alloy_smelting')
+    event.remove('enderio:sag_milling')
+    event.remove('enderio:soul_engine')
+    event.remove('enderio:vat_fermenting')
     event.remove('extendedae:assembler')
     event.remove('extendedae:fixer')
     event.remove('extendedae:cutter')
@@ -36,6 +39,35 @@ RecipeViewerEvents.removeEntries('item', event => {
 })
 
 // yeet('')
+
+yeet('enderio:energetic_photovoltaic_module')
+yeet('enderio:vibrant_photovoltaic_module')
+yeet('enderio:pulsating_photovoltaic_module')
+yeet('enderio:vibrant_capacitor_bank')
+yeet('enderio:advanced_capacitor_bank')
+yeet('enderio:basic_capacitor_bank')
+yeet('enderio:soul_engine')
+yeet('enderio:vat')
+yeet('enderio:alloy_smelter')
+yeet('enderio:wireless_charger')
+yeet('enderio:wireless_charger_antenna')
+yeet('enderio:wireless_charger_antenna_advanced')
+yeet('enderio:wired_charger')
+yeet('enderio:crafter')
+yeet('enderio:farming_station')
+yeet('enderio:energetic_alloy_grinding_ball')
+yeet('enderio:vibrant_alloy_grinding_ball')
+yeet('enderio:redstone_alloy_grinding_ball')
+yeet('enderio:conductive_alloy_grinding_ball')
+yeet('enderio:pulsating_alloy_grinding_ball')
+yeet('enderio:dark_steel_grinding_ball')
+yeet('enderio:soularium_grinding_ball')
+yeet('enderio:end_steel_grinding_ball')
+yeet('enderio:silicon')
+yeet('enderio:iron_gear')
+yeet('enderio:energized_gear')
+yeet('enderio:vibrant_gear')
+yeet('enderio:dark_bimetal_gear')
 
 yeet('embers:dynamic_crystal_seed')
 yeet('neovitae:array_imprisonment')
@@ -169,7 +201,7 @@ yeet('gtceu:auto_maintenance_hatch')
 
 ServerEvents.recipes(event => {
     event.remove({ type: 'neovitae:meteor' })
-    const unreplacedComponentTiers = ['ev', 'iv', 'luv', 'zpm', 'uv', 'uhv']
+    const unreplacedComponentTiers = ['iv', 'luv', 'zpm', 'uv', 'uhv']
     const unreplacedComponentTypes = ['electric_motor', 'electric_pump', 'fluid_regulator', 'conveyor_module', 'electric_piston', 'robot_arm', 'field_generator', 'emitter', 'sensor']
     unreplacedComponentTiers.forEach(tier => {
         unreplacedComponentTypes.forEach(component => event.remove({ output: `gtceu:${tier}_${component}` }))
@@ -322,6 +354,7 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'create:crushing/tuff' })
     event.remove({ id: 'gtceu:electrolyzer/butane_electrolysis' })
     event.remove({ id: 'gtceu:electrolyzer/butene_electrolysis' })
+    event.remove({ id: 'occultism:ritual/misc_stabilized_storage_dark' })
 
     event.remove({ id: 'gtceu:industrial_chemvat/gasoline' })
     event.remove({ id: 'gtceu:large_chemical_reactor/gasoline' })
@@ -367,6 +400,10 @@ ServerEvents.recipes(event => {
     event.remove({ type: 'embers:dawnstone_plate_hammering' })
     event.remove({ type: 'enderio:alloy_smelting' })
     event.remove({ type: 'enderio:smelting' })
+    event.remove({ type: 'enderio:sag_milling' })
+    event.remove({ type: 'enderio:vat_fermenting' })
+    event.replaceInput({}, 'enderio:silicon', 'gtceu:silicon_plate')
+    event.replaceInput({}, 'ae2:silicon', 'gtceu:silicon_plate')
     event.remove({ output: 'create:andesite_alloy' })
     event.remove({ id: 'gtceu:compressor/compress_plate_dust_wood' })
     event.remove({ id: 'gtceu:shaped/bronze_bricks_hull' })
@@ -441,6 +478,7 @@ ServerEvents.recipes(event => {
     event.remove({ output: 'enderio:dark_steel_ingot' })
     event.remove({ output: 'enderio:energetic_alloy_ingot' })
     event.remove({ output: 'enderio:vibrant_alloy_ingot' })
+    event.remove({ type: 'gtceu:mixer', output: 'cosmiccore:vibrant_alloy_dust' })
     event.remove({ output: 'gtceu:hssg_coil_block' })
     event.remove({ output: 'gtceu:mv_machine_casing' })
     event.remove({ output: 'gtceu:naquadah_coil_block' })
@@ -515,6 +553,58 @@ ServerEvents.recipes(event => {
     event.remove({ output: 'metalbarrels:diamond_barrel' })
     event.remove({ output: 'metalbarrels:obsidian_barrel' })
     event.remove({ output: 'metalbarrels:netherite_barrel' })
+
+    event.remove({ id: 'gtceu:mixer/fertilizer' })
+    event.remove({ id: 'gtceu:electrolyzer/fertilizer_decomposition' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_c_s' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_c_t' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_c_p' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_c_a' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_c_d' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_ca_s' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_ca_t' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_ca_p' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_ca_a' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_ca_d' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_a_s' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_a_t' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_a_p' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_a_a' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_a_d' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_g_s' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_g_t' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_g_p' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_g_a' })
+    event.remove({ id: 'gtceu:chemical_reactor/fertilizer_g_d' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_c_s' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_c_t' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_c_p' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_c_a' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_c_d' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_ca_s' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_ca_t' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_ca_p' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_ca_a' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_ca_d' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_a_s' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_a_t' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_a_p' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_a_a' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_a_d' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_g_s' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_g_t' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_g_p' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_g_a' })
+    event.remove({ id: 'gtceu:large_chemical_reactor/fertilizer_g_d' })
+    event.remove({ id: 'gtceu:distillation_tower/distill_fermented_biomass' })
+    event.remove({ id: 'gtceu:distillery/distill_fermented_biomass_to_acetic_acid' })
+    event.remove({ id: 'gtceu:distillery/distill_fermented_biomass_to_water' })
+    event.remove({ id: 'gtceu:distillery/distill_fermented_biomass_to_ethanol' })
+    event.remove({ id: 'gtceu:distillery/distill_fermented_biomass_to_methanol' })
+    event.remove({ id: 'gtceu:distillery/distill_fermented_biomass_to_ammonia' })
+    event.remove({ id: 'gtceu:distillery/distill_fermented_biomass_to_carbon_dioxide' })
+    event.remove({ id: 'gtceu:distillery/distill_fermented_biomass_to_methane' })
+
     event.remove({ id: 'gtceu:distillery/distill_biomass_to_ethanol' })
     event.remove({ id: 'gtceu:distillery/distill_biomass_to_water' })
     event.remove({ id: 'gtceu:distillery/distill_water_small' })
@@ -538,6 +628,13 @@ ServerEvents.recipes(event => {
     event.remove({ id: 'gtceu:shaped/casing_ev' })
     event.remove({ id: 'gtceu:welder/casing_ev' })
     event.remove({ id: 'gtceu:assembler/casing_high_temperature_smelting' })
+    event.remove({ id: 'occultism:crafting/chalk_magenta_impure' })
+    event.remove({ id: 'occultism:crafting/chalk_cyan_impure' })
+    event.remove({ id: 'occultism:ritual/craft_dragonyst_dust' })
+    event.remove({ id: 'gtceu:centrifuge/glowstone_separation' })
+    event.remove({ id: 'gtceu:electric_blast_furnace/blast_ionized_fulgorinth' })
+    event.remove({ id: 'gtceu:assembler/cover_ender_fluid_link' })
+    event.remove({ id: 'gtceu:assembler/cover_ender_item_link' })
 
 
 
@@ -608,6 +705,20 @@ ServerEvents.recipes(event => {
         'minecraft:diamond',
         "minecraft:flint"
     )
+    const enderAlloys = [['energetic_alloy', 'energetic_aluminium'], ['vibrant_alloy', 'vibrant_alloy']]
+    enderAlloys.forEach(([source, target]) => {
+        ['ingot', 'nugget', 'block'].forEach(form => {
+            event.replaceInput({}, 'enderio:' + source + '_' + form, 'cosmiccore:' + target + '_' + form)
+            event.replaceOutput({}, 'enderio:' + source + '_' + form, 'cosmiccore:' + target + '_' + form)
+        })
+    })
+
+    event.replaceInput(
+        { output: 'gtceu:palladium_substation_casing' },
+        '#c:frames/iridium',
+        'cosmiccore:starstruck_halite_frame'
+    )
+
     const sharestones = [
         'waystones:orange_sharestone',
         'waystones:magenta_sharestone',
