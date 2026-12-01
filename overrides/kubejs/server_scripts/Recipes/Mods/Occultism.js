@@ -2,6 +2,18 @@
 console.info('[CosmicFrontiers] - Loaded KubeJS Scripts for Occultism')
 ServerEvents.recipes(event => {
   event.recipes.occultism.spirit_fire('occultism:spirit_attuned_gem', 'gtceu:certus_quartz_gem')
+  event.recipes.gtceu.chemical_bath('frontiers:chalk_cyan_impure')
+    .itemInputs('occultism:chalk_white_impure')
+    .itemOutputs('occultism:chalk_cyan_impure')
+    .inputFluids('1440x gtceu:cyan_dye')
+    .EUt(GTValues.VA[GTValues.HV], 2)
+    .duration(180)
+  event.recipes.gtceu.chemical_bath('frontiers:chalk_magenta_impure')
+    .itemInputs('occultism:chalk_white_impure')
+    .itemOutputs('occultism:chalk_magenta_impure')
+    .inputFluids('1440x gtceu:magenta_dye')
+    .EUt(GTValues.VA[GTValues.HV], 2)
+    .duration(180)
   event.shaped('occultism:magic_lamp_empty', [
     ' C ',
     'CTC',
