@@ -19,6 +19,20 @@ ServerEvents.recipes(event => {
         .duration(5)
         .EUt(GTValues.VA[GTValues.LV], 1)
 
+    event.recipes.gtceu.implosion_compressor('cosmiccore:gravisomantic_powder_to_gravglass_shards_tnt')
+        .itemInputs('4x cosmiccore:gravisomantic_powder')
+        .itemOutputs('3x cosmiccore:gravglass_shards')
+        .explosivesType('4x minecraft:tnt')
+        .duration(5)
+        .EUt(GTValues.VA[GTValues.LV], 1)
+
+    event.recipes.gtceu.implosion_compressor('cosmiccore:gravisomantic_powder_to_gravglass_shards_industrial_tnt')
+        .itemInputs('4x cosmiccore:gravisomantic_powder')
+        .itemOutputs('3x cosmiccore:gravglass_shards')
+        .explosivesType('gtceu:industrial_tnt')
+        .duration(5)
+        .EUt(GTValues.VA[GTValues.LV], 1)
+
     event.recipes.gtceu.forge_hammer('cosmiccore:stormglass_to_pale_scrap')
         .itemInputs('cosmiccore:stormglass')
         .chancedOutput('cosmiccore:pale_scrap', 7500)
