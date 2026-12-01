@@ -465,7 +465,7 @@ ServerEvents.recipes(event => {
         .EUt(GTValues.V[GTValues.HV], 1)
 
     event.recipes.gtceu.assembler('frontiers:pattern_encoding_terminal')
-        .itemInputs('32x gtceu:fine_manasteel_wire', 'ae2:crafting_terminal', 'ae2:blank_pattern', 'gtceu:hv_emitter')
+        .itemInputs('32x cosmiccore:fine_nostium_wire', 'ae2:crafting_terminal', 'ae2:blank_pattern', 'gtceu:hv_emitter')
         .itemOutputs('ae2:pattern_encoding_terminal')
         .duration(160)
         .EUt(GTValues.V[GTValues.HV], 2)
