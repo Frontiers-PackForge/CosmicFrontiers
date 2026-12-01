@@ -1,5 +1,6 @@
 ServerEvents.recipes(event => {
     event.recipes.gtceu.pyrolyse_oven('frontiers:coke_gem')
+        .circuit(3)
         .itemInputs('16x minecraft:coal')
         .itemOutputs('16x gtceu:coke_gem')
         .outputFluids('8000x cosmiccore:hot_coking_vapors')
