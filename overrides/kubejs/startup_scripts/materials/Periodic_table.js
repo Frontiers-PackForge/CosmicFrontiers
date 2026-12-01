@@ -12,6 +12,8 @@ const $MaterialFlags = Java.loadClass('com.gregtechceu.gtceu.api.data.chemical.m
 
 
 GTCEuStartupEvents.materialModification(event => {
+    GTMaterials.Uranium238.setProperty(PropertyKey.BLAST, new $BlastProperty(4500));
+    GTMaterials.Uranium235.setProperty(PropertyKey.BLAST, new $BlastProperty(4500));
     GTMaterials.Carbon.setProperty(PropertyKey.INGOT, new $IngotProperty());
     GTMaterials.Carbon.value().addFlags($MaterialFlags.GENERATE_ROD, $MaterialFlags.GENERATE_LONG_ROD);
     GTMaterials.Scandium.setProperty(PropertyKey.INGOT, new $IngotProperty());
