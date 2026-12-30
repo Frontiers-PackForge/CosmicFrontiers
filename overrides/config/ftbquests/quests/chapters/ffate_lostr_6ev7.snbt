@@ -9,7 +9,12 @@
 	}
 	id: "2BFE3D121C4938C6"
 	order_index: 0
-	quest_links: [ ]
+	quest_links: [{
+		id: "47473DFC8AD846F4"
+		linked_quest: "04DC5B1CB3271FB3"
+		x: -2.0d
+		y: -6.0d
+	}]
 	quests: [
 		{
 			dependencies: ["7C2F955386C9378D"]
@@ -24,7 +29,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["4640766C36B5DCE4"]
+			dependencies: ["22237EAA62002D34"]
 			dependency_requirement: "one_completed"
 			hide_dependency_lines: false
 			icon: {
@@ -51,15 +56,959 @@
 					type: "location"
 				}
 				{
-					deed: "frontiers:sky_runner"
+					deed: "frontiers:depth_call_4"
 					disclosure: "sealed"
 					id: "2EFAD542925BC6D6"
 					presentation: "standard"
 					type: "cosmiccore:deed"
 				}
 			]
+			x: -3.5d
+			y: -14.0d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				dependency: 5062176188310871268L
+				visible: 0b
+			}]
+			dependencies: ["4640766C36B5DCE4"]
+			icon: {
+				components: {
+					"create:clipboard_content": {
+						pages: [[{
+							checked: 0b
+							icon: { }
+							item_amount: 0
+							text: "Wa"
+						}]]
+						previously_opened_page: 0
+						read_only: 0b
+						type: "written"
+					}
+				}
+				id: "create:clipboard"
+			}
+			id: "377EB6C1BF1D1663"
+			shape: "hexagon"
+			size: 1.75d
+			tasks: [{
+				id: "00B67ECEA90A84AC"
+				type: "checkmark"
+			}]
+			x: 17.0d
+			y: 0.0d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "030E471F9057C0ED"
+			tasks: [{
+				id: "78AE272FCBF72827"
+				item: { count: 1, id: "gtceu:large_maceration_tower" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "20272E4DDACD7BDB"
+			tasks: [{
+				id: "2FC495E8CEC07188"
+				item: { count: 1, id: "gtceu:large_chemical_bath" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 1.5d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "698B862B1A17EDB2"
+			tasks: [{
+				id: "66C7F974FB9FF5AD"
+				item: { count: 1, id: "gtceu:large_centrifuge" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 0.0d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "2E1DAEB77C073257"
+			tasks: [{
+				id: "2CACA6E481987AE7"
+				item: { count: 1, id: "gtceu:large_mixer" }
+				type: "item"
+			}]
+			x: 21.5d
+			y: 1.5d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "204DFF567E314D3B"
+			tasks: [{
+				id: "3DC36D33435A8B0A"
+				item: { count: 1, id: "gtceu:large_electrolyzer" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 4.5d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "79CC35BEA4765818"
+			tasks: [{
+				id: "005AB7DFB47E2ED0"
+				item: { count: 1, id: "gtceu:large_electromagnet" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "7EE873D5D5EF3A04"
+			tasks: [{
+				id: "4309D705C6A33441"
+				item: { count: 1, id: "gtceu:large_packer" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 1.5d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "6747465532A34F35"
+			tasks: [{
+				id: "3171527A3F968EFE"
+				item: { count: 1, id: "gtceu:large_assembler" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["377EB6C1BF1D1663"]
+			icon: {
+				id: "gtceu:large_circuit_assembler"
+			}
+			id: "27555CC151735847"
+			shape: "gear"
+			tasks: [{
+				id: "73A4EFDA745322AE"
+				type: "checkmark"
+			}]
+			x: 17.0d
+			y: -1.5d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "40830E5EA3A84718"
+			tasks: [{
+				id: "6CB3D227138CB462"
+				item: { count: 1, id: "gtceu:large_arc_smelter" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 1.5d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "616D1DCAAA28B7DA"
+			tasks: [{
+				id: "09B849EBA8E35B58"
+				item: { count: 1, id: "gtceu:large_engraving_laser" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 3.0d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "7B576E1A253B80A8"
+			tasks: [{
+				id: "56632DA5A9FE7D94"
+				item: { count: 1, id: "gtceu:large_sifting_funnel" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 4.5d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "3BF534DA2067203A"
+			tasks: [{
+				id: "117052059BD18717"
+				item: { count: 1, id: "gtceu:large_autoclave" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "516DFD4E32C9AD16"
+			tasks: [{
+				id: "564984943CB91E7E"
+				item: { count: 1, id: "gtceu:large_material_press" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 3.0d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "60515FF8F9B454D2"
+			tasks: [{
+				id: "77A3DB05BBDDEF5C"
+				item: { count: 1, id: "gtceu:large_brewer" }
+				type: "item"
+			}]
+			x: 17.0d
+			y: 1.5d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "2CC7E33E6B898971"
+			tasks: [{
+				id: "7413D6A91AA94DAB"
+				item: { count: 1, id: "gtceu:large_cutter" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 0.0d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "264ACC406B2CD2F9"
+			tasks: [{
+				id: "5B642D5C41B3C9E9"
+				item: { count: 1, id: "gtceu:large_distillery" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 1.5d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "56D293093A36A2E2"
+			tasks: [{
+				id: "367DE1A641BCA178"
+				item: { count: 1, id: "gtceu:large_extractor" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 3.0d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "1C4221A20552A16B"
+			tasks: [{
+				id: "52EB6B20FA417043"
+				item: { count: 1, id: "gtceu:large_extruder" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 4.5d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "113BCC669C546D14"
+			tasks: [{
+				id: "0CD1B2934D0CA3C6"
+				item: { count: 1, id: "gtceu:large_solidifier" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "25140F4D7CA648DE"
+			tasks: [{
+				id: "269BC38F6EE3AE7A"
+				item: { count: 1, id: "gtceu:large_wiremill" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 1.5d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "7A09427435B4D3B9"
+			tasks: [{
+				id: "4CE9A1C53EDDF05B"
+				item: { count: 1, id: "gtceu:large_welder" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 3.0d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				asset: "cosmiccore:textures/gui/ftbquests/dependency_lines/main_quest_line.png"
+				dependency: 3998834462402877027L
+				visible: 1b
+			}]
+			dependencies: ["377EB6C1BF1D1663"]
+			id: "78DF975BA9CB07FB"
+			tasks: [{
+				id: "06ADBE9092EA9878"
+				item: { count: 1, id: "gtceu:large_spooler" }
+				type: "item"
+			}]
+			x: 20.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4640766C36B5DCE4"]
+			id: "5D88985AC44032BF"
+			tasks: [{
+				id: "37C102CE93DC4237"
+				item: { count: 1, id: "cosmiccore:essence_reactor" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5D88985AC44032BF"]
+			icon: {
+				id: "cosmiccore:balanced_spirit_crystal"
+			}
+			id: "17FCAF76D3681B04"
+			tasks: [
+				{
+					id: "3E1BB39FAD9720B3"
+					item: { count: 1, id: "cosmiccore:balanced_spirit_crystal" }
+					type: "item"
+				}
+				{
+					id: "2BDCF098F9308FA5"
+					item: { count: 1, id: "cosmiccore:dusk_spirit_shard" }
+					type: "item"
+				}
+				{
+					id: "4F58CFA96BCC60D9"
+					item: { count: 1, id: "cosmiccore:dawn_spirit_shard" }
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			cosmiccore_dependency_lines: [{
+				dependency: 350255049850953651L
+				target_link: 5136142054909822708L
+				visible: 1b
+			}]
+			dependencies: [
+				"09D6A7643B33E7E0"
+				"04DC5B1CB3271FB3"
+				"57CB2AF522B6FE0A"
+			]
+			id: "6263782997F4E564"
+			tasks: [{
+				id: "1BD70F556077A260"
+				item: { count: 1, id: "cosmiccore:melodic_alloy_ingot" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["5E52FB677FFE69C5"]
+			id: "1D0E9D5CD6FBD503"
+			tasks: [{
+				id: "198B83BCD27391B3"
+				item: { count: 1, id: "cosmiccore:signalum_ingot" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["17FCAF76D3681B04"]
+			id: "4C94C21470B84492"
+			tasks: [{
+				id: "2389AC5D924F78A6"
+				item: { count: 1, id: "cosmiccore:balanced_spirit_crystal_cluster" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4C94C21470B84492"]
+			id: "16870C13D13D70BD"
+			tasks: [{
+				id: "6F09657614AC1DF3"
+				item: { count: 1, id: "cosmiccore:spirit_runed_enthel_cpu_wafer" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"16870C13D13D70BD"
+				"6263782997F4E564"
+			]
+			id: "01190F02364F1627"
+			tasks: [{
+				id: "01D6DA4E4DDF512A"
+				item: { count: 1, id: "cosmiccore:enthelic_processor" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["4640766C36B5DCE4"]
+			icon: {
+				id: "gtceu:impure_sodium_tungstate_solution_bucket"
+			}
+			id: "0AD4429ABFE67491"
+			tasks: [
+				{
+					id: "277F519BFB2CD32C"
+					item: { count: 1, id: "gtceu:impure_sodium_tungstate_solution_bucket" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "41AAE55E95DBF7CC"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0AD4429ABFE67491"]
+			icon: {
+				id: "gtceu:sodium_tungstate_solution_bucket"
+			}
+			id: "70EA4456FD5A44AC"
+			tasks: [
+				{
+					id: "769E0D1F435647B8"
+					item: { count: 1, id: "gtceu:sodium_tungstate_solution_bucket" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "20589DB38835BEF7"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70EA4456FD5A44AC"]
+			icon: {
+				id: "gtceu:trioctylammonium_isopolytungstate_bucket"
+			}
+			id: "60EA46325D4ECBFA"
+			tasks: [
+				{
+					id: "31084B760C594652"
+					item: { count: 1, id: "gtceu:trioctylammonium_isopolytungstate_bucket" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "526BC0AE82F7263A"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["60EA46325D4ECBFA"]
+			id: "30DA37673C1C7E11"
+			tasks: [{
+				id: "65D50680DD468E14"
+				item: { count: 1, id: "gtceu:ammonium_paratungstate_dust" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["30DA37673C1C7E11"]
+			id: "0DB78AB6809E759E"
+			tasks: [{
+				id: "2E4551270C5B7C6E"
+				item: { count: 1, id: "gtceu:tungstic_acid_dust" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0DB78AB6809E759E"]
+			id: "599BC106B814562A"
+			tasks: [{
+				id: "5073F0764A6868B9"
+				item: { count: 1, id: "gtceu:tungsten_trioxide_dust" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["599BC106B814562A"]
+			id: "6D883C1545828184"
+			tasks: [{
+				id: "3D64C4418A7344E2"
+				item: { count: 1, id: "gtceu:tungsten_dust" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"6D883C1545828184"
+				"3D1E4172A73DCA82"
+				"04DC5B1CB3271FB3"
+			]
+			id: "73363DE06505F084"
+			tasks: [{
+				id: "77A8449D7280227C"
+				item: { count: 1, id: "cosmiccore:prismatic_tungstensteel_ingot" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -4.0d
+		}
+		{
+			icon: {
+				id: "cosmiccore:prisma_bucket"
+			}
+			id: "3D1E4172A73DCA82"
+			tasks: [
+				{
+					id: "6A64E24CB89F04EC"
+					item: { count: 1, id: "cosmiccore:prisma_bucket" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "3F316D03AF2AC5B1"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			x: 9.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["73363DE06505F084"]
+			id: "5E52FB677FFE69C5"
+			size: 1.5d
+			tasks: [{
+				id: "1F6EE295705C2C01"
+				item: { count: 1, id: "cosmiccore:prismatic_tungstensteel_coil_block" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4640766C36B5DCE4"]
+			id: "23B2FBD2B91E14CA"
+			tasks: [{
+				id: "3422C7E257D35B89"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["23B2FBD2B91E14CA"]
+			id: "390FC455C4FA8E98"
+			tasks: [{
+				id: "04D9B40C7F6B0250"
+				type: "custom"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4640766C36B5DCE4"]
+			id: "58EF94F2EAC07480"
+			tasks: [{
+				id: "28AC2DC80263FED3"
+				item: { count: 1, id: "gtceu:insoluble_plat_group_residue_dust" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["58EF94F2EAC07480"]
+			icon: {
+				id: "gtceu:rhodium_sulfate_solution_bucket"
+			}
+			id: "6D0696D52264069E"
+			tasks: [
+				{
+					id: "5788CE1A5BB2CDFE"
+					item: { count: 1, id: "gtceu:rhodium_sulfate_solution_bucket" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "24EDA0717DDB032A"
+					optional_task: true
+					type: "checkmark"
+				}
+			]
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["6D0696D52264069E"]
+			id: "406E23772518B2CE"
+			tasks: [{
+				id: "3D3E97EB5CC8630D"
+				item: { count: 1, id: "gtceu:crude_rhodium_dust" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["406E23772518B2CE"]
+			id: "2A56188E4CA30A52"
+			tasks: [{
+				id: "262A17B8CB4ECBB7"
+				item: { count: 1, id: "gtceu:sodium_hexachlororhodate_dust" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2A56188E4CA30A52"]
+			id: "09D6A7643B33E7E0"
+			tasks: [{
+				id: "23B0398602B7CA2F"
+				item: { count: 1, id: "gtceu:rhodium_dust" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["390FC455C4FA8E98"]
+			id: "04DC5B1CB3271FB3"
+			tasks: [{
+				id: "5FE0AB5876EB2B6B"
+				item: { count: 1, id: "cosmiccore:moondrop_dust" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4640766C36B5DCE4"]
+			id: "472472F43F9305E1"
+			tasks: [{
+				id: "744583154EE2614E"
+				item: { count: 1, id: "cosmiccore:brown_algae" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4640766C36B5DCE4"]
+			id: "19D6037FE47E485D"
+			tasks: [{
+				id: "55E08C68965C4498"
+				item: { count: 1, id: "cosmiccore:purple_algae" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4640766C36B5DCE4"]
+			id: "046D769664631DEB"
+			tasks: [{
+				id: "1FFE48D84BDC7992"
+				item: { count: 1, id: "cosmiccore:teal_algae" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"472472F43F9305E1"
+				"046D769664631DEB"
+				"19D6037FE47E485D"
+			]
+			id: "2AE6754D1DFEE2D4"
+			tasks: [{
+				id: "53EF71DEE532C930"
+				item: { count: 1, id: "cosmiccore:chromaplast_jelly" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"2AE6754D1DFEE2D4"
+				"5E52FB677FFE69C5"
+			]
+			id: "00A139BB9F32377C"
+			tasks: [{
+				id: "52AFCD32AF500CD7"
+				item: { count: 1, id: "cosmiccore:flesh_packed_uranium_fuel" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"00A139BB9F32377C"
+				"3611502D81F8446D"
+			]
+			id: "70D78E1DE1A22F29"
+			tasks: [{
+				id: "07BF87FE4E2E1E82"
+				item: { count: 1, id: "cosmiccore:spent_flesh_packed_uranium_fuel" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["70D78E1DE1A22F29"]
+			id: "0CC893286B654493"
+			tasks: [{
+				id: "0AA3E709B36E0CD2"
+				item: { count: 1, id: "cosmiccore:fleshy_uranium_waste" }
+				type: "item"
+			}]
 			x: 0.0d
-			y: -3.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["1D0E9D5CD6FBD503"]
+			id: "3611502D81F8446D"
+			tasks: [{
+				id: "180E6EEDABAD310D"
+				item: { count: 1, id: "cosmiccore:void_salt_fissiom" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0CC893286B654493"]
+			id: "57CB2AF522B6FE0A"
+			tasks: [{
+				id: "4826F379FA827FDD"
+				item: { count: 1, id: "gtceu:hafnium_dust" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6263782997F4E564"]
+			id: "22237EAA62002D34"
+			tasks: [{
+				id: "560DB41F1E7D4F81"
+				type: "custom"
+			}]
+			x: -3.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["2AE6754D1DFEE2D4"]
+			id: "4AF3D2BE1FD918FE"
+			tasks: [{
+				id: "4055A1D58676FD0A"
+				item: { count: 1, id: "gtceu:chromaplast_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			id: "0823E948F99D4DD7"
+			tasks: [{
+				id: "342D053056B8D06F"
+				item: { count: 1, id: "occultism:chalk_rainbow" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -11.5d
+		}
+		{
+			dependencies: [
+				"4640766C36B5DCE4"
+				"5F2B910F269E5D38"
+			]
+			id: "3BB8B2558026BB20"
+			tasks: [{
+				id: "302C60B62249D6A9"
+				item: { count: 1, id: "gtceu:ionized_fulgorinth_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "568D2BB117CB1A15"
+			tasks: [{
+				id: "2EE61BB8BE453244"
+				item: { count: 1, id: "cosmiccore:tempest_fulgurite" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["568D2BB117CB1A15"]
+			id: "5F2B910F269E5D38"
+			tasks: [{
+				id: "682A2537A1C172E7"
+				item: { count: 1, id: "gtceu:fulgurite_dust" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3BB8B2558026BB20"]
+			id: "1E01BA1693769D77"
+			shape: "gear"
+			tasks: [{
+				id: "569C3BC2FCEBA80A"
+				item: { count: 1, id: "ars_elemental:sparkflower" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
 		}
 	]
 }

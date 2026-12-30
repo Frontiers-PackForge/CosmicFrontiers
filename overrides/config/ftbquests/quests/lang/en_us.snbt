@@ -3,7 +3,7 @@
 	chapter.208B6A32E147B069.title: "&fNegative Simulative Space&r- [&c&lUHV&7]"
 	chapter.2581DD8D257503F2.title: "&fThe Goddess of the Moon&r- [&9IV&7]"
 	chapter.27EE1201299A812F.title: "Baubles and Trinkets"
-	chapter.2BFE3D121C4938C6.title: "&fA Lone Thread&r- [&5EV&7]"
+	chapter.2BFE3D121C4938C6.title: "&fA Lone Thread&r- [&5EV&7&r]"
 	chapter.2D7501C36E4E217A.title: "&fThe 8th Circle &r- [&dLuV&7]"
 	chapter.33E6132E4C81BC80.title: "&eNew? Start Here!"
 	chapter.41ACB8C2AA9CE9F1.title: "&fThe First Steps &r- [&eSteam&r]"
@@ -97,6 +97,7 @@
 	]
 	quest.04D15703B3D383E2.quest_subtitle: "A better industrial macerator"
 	quest.04D15703B3D383E2.title: "Powderizer Secondary Uses"
+	quest.04DC5B1CB3271FB3.quest_subtitle: "Powderized Moondew"
 	quest.04E6BCCDEBBE8555.quest_desc: [
 		"Uh, it makes 1920eu/t"
 		""
@@ -379,7 +380,19 @@
 		"up to -600m"
 	]
 	quest.14D6F3083E2DD469.quest_subtitle: "Tier Three Armor"
-	quest.15DCE4A5DE87DF3A.quest_subtitle: "To the souls who were never found"
+	quest.15DCE4A5DE87DF3A.quest_desc: [
+		"          REGRET HATE REGRET LOVE REGRET LIVING "
+		"           REGRET BODY REGRET SOUL REGRET HEART "
+		"          REGRET MIND REGRET LOVE REGRET WORLD"
+		""
+		""
+		""
+		"The fragments of an unnamed being rest down here, amongst the rot, discarded and rejected by a higher form. Lost in the tides of sorroful emotions, part of a missing essence feels familiar to you."
+		""
+		""
+		"Lua?"
+	]
+	quest.15DCE4A5DE87DF3A.quest_subtitle: "To the soul(s?) who were never found"
 	quest.15DCE4A5DE87DF3A.title: "The Bottom of the Abyss?"
 	quest.15E83FF40983A8F5.quest_desc: [
 		"Allows you to carry a little extra 'stuff' (abstract) on your player."
@@ -451,6 +464,8 @@
 		"&7You march onward, into the mouth of hell; unaware of who observes you."
 	]
 	quest.16EE5D3DB14F4331.quest_subtitle: "Granting Access to Hell"
+	quest.17FCAF76D3681B04.quest_subtitle: "Stable Spiritual Energies"
+	quest.17FCAF76D3681B04.title: "Balanced Malum Spirits"
 	quest.18153CD2A0487F03.quest_desc: ["Spirit Fire can be created by throwing a demons dream fruit on the ground, and lighting it on fire."]
 	quest.18153CD2A0487F03.quest_subtitle: "Calm Flames"
 	quest.184972E80D9D1F2C.quest_desc: [
@@ -534,6 +549,12 @@
 		"The primitive pump can accept \"Pump Hatches\", ULV Hatches, or LV hatches, each tier of hatch above pump hatch, increases the yield per cycle."
 	]
 	quest.1D9546741C6C9771.quest_subtitle: "A simple pump"
+	quest.1E01BA1693769D77.quest_desc: [
+		"Sparkflowers from Arse Elemental can help a lot with glowstone production unless you want to do Witch Vivariums."
+		""
+		"You can find them in Flashing Forests. if you haven't made a natures compass yet, may be a worthwhile investment."
+	]
+	quest.1E01BA1693769D77.quest_subtitle: "Glowstone Troubles?"
 	quest.1E348A557ECB9BEA.quest_desc: [
 		"Will automatically push the contents stored within to your AE2 grid."
 		""
@@ -597,6 +618,15 @@
 	]
 	quest.216BBFB436BC4713.quest_subtitle: "Making the hard part, easier"
 	quest.21EC2FF351067FFF.quest_subtitle: "How to get your first (proper) combustion fuels"
+	quest.22237EAA62002D34.quest_desc: [
+		"As you explored deeper into the abyss, there was a dark scarlet fog wall upon finding the bottom."
+		""
+		"Entering this fog would always kill you, be it from the pressure damage, or the enraged murkbloom prsent in the water."
+		""
+		""
+		"Your curiousity pulls at your heart and mind, it's time to go deeper."
+	]
+	quest.22237EAA62002D34.quest_subtitle: "...?"
 	quest.230BE17C3009554C.quest_desc: [
 		"Now that you have access to Somarust casings and Stainless steel, it's worth considering upgrading your EBFS to the 2nd tier."
 		""
@@ -610,6 +640,8 @@
 	]
 	quest.230BE17C3009554C.quest_subtitle: "Tier 2"
 	quest.230BE17C3009554C.title: "A Better EBF"
+	quest.23B2FBD2B91E14CA.quest_subtitle: "Weird Plants"
+	quest.23B2FBD2B91E14CA.title: "Farming the Firmament"
 	quest.24234FDC4A206DA5.quest_desc: [
 		"Computation Arrays allow you to convert &bEU&r (and potentially other resources) into &eComputer Work Units&r. Which we will informally call either &aCWU&r or &aCompute&r."
 		""
@@ -671,6 +703,13 @@
 		"PS. Dwarven Oil helps reduce the crafting time and allows the IPBF to parallel harder, use it."
 	]
 	quest.27511ADDB495D14D.quest_subtitle: "Stop trying to eat your metals"
+	quest.27555CC151735847.quest_desc: [
+		"Still an IV recipe."
+		""
+		"Come on now, I can't be too nice."
+	]
+	quest.27555CC151735847.quest_subtitle: "Where is it!?!?!"
+	quest.27555CC151735847.title: "Where's the Circuit Assembler!?"
 	quest.27C5FA2490846E4B.quest_desc: [
 		"Take coal and shove it into your pyro ovens. This will produce Coking vapors."
 		""
@@ -964,6 +1003,21 @@
 		"Once you have made your first &aMV circuits&r, it is strongly recommended to invest them into the &eCircuit Assembler&r, which is the most expensive singleblock of any tier, usually granting higher tier circuit crafts or shortcuts for current circuit recipes."
 	]
 	quest.373DE13547832AB8.quest_subtitle: "Getting your first MV Circuit!"
+	quest.377EB6C1BF1D1663.quest_desc: [
+		"Okay so basically."
+		""
+		"&aLarge machines&r, they're larger versions of the &6single blocks&r you've been using so far."
+		""
+		"Large machines are special, they act as if they are &b16 machines&r at once by default, this is what is known as &6Innate Parallels&r."
+		""
+		"Innate Parallels are given to all the large machines you can craft in EV, attached to this quest is every single multi you can now make, and i mean all of them."
+		""
+		"Pick and choose what seems useful to you! Some are useful sooner than others."
+		""
+		"Oh and if it wasn't obvious yet, you'll need &5EV Parts&r to craft these."
+	]
+	quest.377EB6C1BF1D1663.quest_subtitle: "Oh &oGod"
+	quest.377EB6C1BF1D1663.title: "The Dawn of the Great Factory"
 	quest.3783BCAAC66A76E1.quest_desc: [
 		"The Bronze Steam turbine allows you to insert a turbine rotor alongside your steam to produce >4A of LV power per multiblock."
 		""
@@ -1044,6 +1098,8 @@
 		"&l"
 	]
 	quest.3CE82619B0AEEC42.quest_subtitle: "Titanium : Step 4"
+	quest.3D1E4172A73DCA82.quest_desc: ["Your more efficient distillation methods of biomana slurry has been producing this as a byproduct this entire time. Surely you haven't been voiding this, right?"]
+	quest.3D1E4172A73DCA82.quest_subtitle: "You should have a bunch by now"
 	quest.3D236794B8757616.quest_desc: [
 		"The &aLeyline Orrery&r is the companion tool of the &eLeyline Compressor&r, allowing you to access and easily deploy any leyline patterns within your AE2 system."
 		""
@@ -1308,6 +1364,7 @@
 		"Both are renewable, just one is much easier to scale, and it's most likely TBSD.(Thunder Boosted Source Diesel) compared to cetane"
 	]
 	quest.4AA12DEF3B9ED6D2.quest_subtitle: "Oh."
+	quest.4AF3D2BE1FD918FE.quest_subtitle: "Finally, a need for runed steel!"
 	quest.4B6C5108309A0926.quest_subtitle: "NYI"
 	quest.4B8BB9D41D0D0652.quest_desc: [
 		"AE2 devices, when attached to a AE2 network, consume 'channels'. "
@@ -1509,6 +1566,11 @@
 	]
 	quest.581145B56BCEB344.quest_subtitle: "Mmmm, Crunchy..."
 	quest.581145B56BCEB344.title: "Circuits Galore"
+	quest.58EF94F2EAC07480.quest_desc: [
+		"First off, you will not be completing all of platinum products in one sitting."
+		"Rhodium is your first goal, Ruthenium and Iridium will require at least EV energy hatches, and Osmium will require at least IV, so keep the spare products around, you'll need to process them later!"
+	]
+	quest.58EF94F2EAC07480.quest_subtitle: "The journey through rare platinum products"
 	quest.5932B46BC3A3AF35.quest_subtitle: "Algae, we love Algae"
 	quest.5973534E85F5D126.quest_subtitle: "Better Iesnium"
 	quest.599DB6B01E4EA14D.quest_desc: [
@@ -1547,11 +1609,19 @@
 		"- The Actual &aSteam Grinder Controller&r"
 		"- 22 &aSteam Machine Casings&r (&eNot including casings used in crafts!&r)"
 		""
-		"&bNOTE&r: &eJust like all &r<&6HV&r &eMacerators, it does not yield byproducts &r(&bSlots 2-4 in EMI&r)"
+		"&bNOTE&r: &eJust like all &6Steam Tier&r &eMacerators, it does not yield byproducts &r(&bSlots 2-4 in EMI&r)"
 	]
 	quest.5C931C1E3917BC14.quest_subtitle: "A Bigger Macerator"
 	quest.5CAF8B02C3FE99ED.quest_desc: ["After that get your &eSodium Dichromate Solution&r, and add some &eCarbon&r with it inside a &achemical dehydrator&r again. This should yield you some &bChromium (III) Oxide&r as well as byproducts of &6Soda Ash&r and &6Carbon Monoxide&r"]
 	quest.5CAF8B02C3FE99ED.quest_subtitle: "Almost..."
+	quest.5D88985AC44032BF.quest_desc: [
+		"With multiple disciplines of magic at your disposal now, it is time to put them to work."
+		""
+		"The essence reactor melds various materials together based on synergy or contrast."
+		""
+		"Overall, this will be one of the more staple machines for generalized magic chemistry for EV+"
+	]
+	quest.5D88985AC44032BF.quest_subtitle: "Arcane Chemistry"
 	quest.5E1DF9CD2C9197EB.quest_desc: [
 		"First up we need to make the chromite a solution."
 		"Take &eChromite&r, &eOxygen&r, and &eSodium Cabonate Solution&r and react them in a &achemical reactor&r."
@@ -1578,6 +1648,12 @@
 	]
 	quest.5E380EE48FCB8769.quest_subtitle: "The Altar of Life"
 	quest.5E52D9ECB6805C81.quest_subtitle: "Gemstones from the Abyss"
+	quest.5E52FB677FFE69C5.quest_desc: [
+		"Your next coil, in IV, is \"Resonant Virtue Meld\". However, this coil is gated by the Assembly Line, and is much more expensive than your current Prismatic Tungstensteel Coils."
+		""
+		"For the time being, this will be your last 'cheap' coil, future coils you'll want to allocate as you can scale production for them appropriately."
+	]
+	quest.5E52FB677FFE69C5.quest_subtitle: "The Last Easy Coil"
 	quest.5F55CD2D827BB910.quest_desc: [
 		"Look, in all honesty I know you ate at least 3 of the previous white chalks considering your face is plastered in them."
 		""
@@ -2075,6 +2151,7 @@
 	task.02FF0CB0BB8B996B.title: "I got it! (Skip)"
 	task.037C31F5CB5992C9.title: "I got it! (Skip)"
 	task.0385A2ACE22B5917.title: "I got it! (Skip)"
+	task.04D9B40C7F6B0250.title: "Moondew and you"
 	task.079B9F25AE57DE72.title: "I got it! (Skip)"
 	task.09D7B8C835ECFFE5.title: "I got it! (Skip)"
 	task.0B02CD38DF68DF8F.title: "I got it! (Skip)"
@@ -2133,6 +2210,7 @@
 	task.5181B5648B30F4E4.title: "Any early AE2 Crafting CPU"
 	task.51A289DC0A296420.title: "I got it! (Skip)"
 	task.522672FFDC254398.title: "I got it! (Skip)"
+	task.560DB41F1E7D4F81.title: "Pressure Module Mk4"
 	task.564BA802F56F8773.title: "Any Dense Smart Cable"
 	task.56E39BC73E0C1ABF.title: "I got it! (Skip)"
 	task.5735E4BF3A3C1A60.title: "I got it! (Skip)"

@@ -189,6 +189,7 @@
 		{
 			dependencies: ["2FD2453CE6298D0D"]
 			id: "254BB28ACDB58EBE"
+			size: 2.0d
 			tasks: [{
 				id: "7ADB242D203C3EB4"
 				item: { count: 1, id: "cosmiccore:hex_processor_mainframe" }
@@ -1751,11 +1752,20 @@
 			y: 10.5d
 		}
 		{
-			cosmiccore_dependency_lines: [{
-				dependency: 2025455556387430351L
-				visible: 0b
-			}]
-			dependencies: ["1C1BDD18E2D05FCF"]
+			cosmiccore_dependency_lines: [
+				{
+					dependency: 2025455556387430351L
+					visible: 0b
+				}
+				{
+					dependency: 2687437911883091646L
+					visible: 0b
+				}
+			]
+			dependencies: [
+				"1C1BDD18E2D05FCF"
+				"254BB28ACDB58EBE"
+			]
 			id: "31F17F4736AEEAA6"
 			shape: "hexagon"
 			size: 2.0d
