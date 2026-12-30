@@ -1,0 +1,1606 @@
+{
+  "profiles": [
+    {
+      "nutrient": 120,
+      "fertilizer": 1.5,
+      "duration": 80,
+      "yieldAmount": 1
+    },
+    {
+      "nutrient": 60,
+      "fertilizer": 1,
+      "duration": 60,
+      "yieldAmount": 1
+    },
+    {
+      "nutrient": 240,
+      "fertilizer": 3,
+      "duration": 180,
+      "yieldAmount": 4
+    },
+    {
+      "nutrient": 40,
+      "fertilizer": 0.5,
+      "duration": 40,
+      "yieldAmount": 1
+    },
+    {
+      "nutrient": 60,
+      "fertilizer": 0.5,
+      "duration": 75,
+      "yieldAmount": 1
+    },
+    {
+      "nutrient": 80,
+      "fertilizer": 1,
+      "duration": 80,
+      "yieldAmount": 1
+    },
+    {
+      "nutrient": 100,
+      "fertilizer": 1.5,
+      "duration": 90,
+      "yieldAmount": 1
+    },
+    {
+      "nutrient": 100,
+      "fertilizer": 1,
+      "duration": 60,
+      "yieldAmount": 1
+    }
+  ],
+  "quality": {
+    "normal": {
+      "nutrient": 1,
+      "fertilizer": 1,
+      "duration": 1,
+      "yieldAmount": 1
+    },
+    "iron": {
+      "nutrient": 1.15,
+      "fertilizer": 2,
+      "duration": 1,
+      "yieldAmount": 1
+    },
+    "gold": {
+      "nutrient": 1.35,
+      "fertilizer": 4,
+      "duration": 1,
+      "yieldAmount": 1
+    },
+    "diamond": {
+      "nutrient": 1.7,
+      "fertilizer": 8,
+      "duration": 1,
+      "yieldAmount": 1
+    }
+  },
+  "plants": {
+    "ars_elemental:flashpine_pod": {
+      "profile": 0,
+      "output": "ars_elemental:flashpine_pod"
+    },
+    "ars_elemental:sparkflower": {
+      "profile": 1,
+      "output": "ars_elemental:sparkflower"
+    },
+    "ars_elemental:yellow_archwood_sapling": {
+      "profile": 2,
+      "output": "ars_elemental:yellow_archwood_log"
+    },
+    "ars_nouveau:bastion_pod": {
+      "profile": 0,
+      "output": "ars_nouveau:bastion_pod"
+    },
+    "ars_nouveau:blue_archwood_sapling": {
+      "profile": 2,
+      "output": "ars_nouveau:blue_archwood_log"
+    },
+    "ars_nouveau:bombegranate_pod": {
+      "profile": 0,
+      "output": "ars_nouveau:bombegranate_pod"
+    },
+    "ars_nouveau:frostaya_pod": {
+      "profile": 0,
+      "output": "ars_nouveau:frostaya_pod"
+    },
+    "ars_nouveau:green_archwood_sapling": {
+      "profile": 2,
+      "output": "ars_nouveau:green_archwood_log"
+    },
+    "ars_nouveau:magebloom_crop": {
+      "profile": 1,
+      "output": "ars_nouveau:magebloom_fiber"
+    },
+    "ars_nouveau:mendosteen_pod": {
+      "profile": 0,
+      "output": "ars_nouveau:mendosteen_pod"
+    },
+    "ars_nouveau:purple_archwood_sapling": {
+      "profile": 2,
+      "output": "ars_nouveau:purple_archwood_log"
+    },
+    "ars_nouveau:red_archwood_sapling": {
+      "profile": 2,
+      "output": "ars_nouveau:red_archwood_log"
+    },
+    "ars_nouveau:sourceberry_bush": {
+      "profile": 0,
+      "output": "ars_nouveau:sourceberry_bush"
+    },
+    "biomesoplenty:barley": {
+      "profile": 3,
+      "output": "biomesoplenty:barley"
+    },
+    "biomesoplenty:blue_hydrangea": {
+      "profile": 1,
+      "output": "biomesoplenty:blue_hydrangea"
+    },
+    "biomesoplenty:brimstone_cluster": {
+      "profile": 1,
+      "output": "biomesoplenty:brimstone_cluster"
+    },
+    "biomesoplenty:burning_blossom": {
+      "profile": 1,
+      "output": "biomesoplenty:burning_blossom"
+    },
+    "biomesoplenty:bush": {
+      "profile": 4,
+      "output": "biomesoplenty:bush"
+    },
+    "biomesoplenty:cattail": {
+      "profile": 5,
+      "output": "biomesoplenty:cattail"
+    },
+    "biomesoplenty:clover": {
+      "profile": 3,
+      "output": "biomesoplenty:clover"
+    },
+    "biomesoplenty:cypress_sapling": {
+      "profile": 2,
+      "output": "minecraft:spruce_log"
+    },
+    "biomesoplenty:dead_grass": {
+      "profile": 3,
+      "output": "biomesoplenty:dead_grass"
+    },
+    "biomesoplenty:dead_sapling": {
+      "profile": 2,
+      "output": "biomesoplenty:dead_log"
+    },
+    "biomesoplenty:desert_grass": {
+      "profile": 3,
+      "output": "biomesoplenty:desert_grass"
+    },
+    "biomesoplenty:dune_grass": {
+      "profile": 3,
+      "output": "biomesoplenty:dune_grass"
+    },
+    "biomesoplenty:empyreal_sapling": {
+      "profile": 2,
+      "output": "biomesoplenty:empyreal_log"
+    },
+    "biomesoplenty:endbloom": {
+      "profile": 1,
+      "output": "biomesoplenty:endbloom"
+    },
+    "biomesoplenty:enderphyte": {
+      "profile": 1,
+      "output": "biomesoplenty:enderphyte"
+    },
+    "biomesoplenty:eyebulb": {
+      "profile": 1,
+      "output": "biomesoplenty:eyebulb"
+    },
+    "biomesoplenty:fir_sapling": {
+      "profile": 2,
+      "output": "biomesoplenty:fir_log"
+    },
+    "biomesoplenty:flowering_oak_sapling": {
+      "profile": 2,
+      "output": "minecraft:oak_log"
+    },
+    "biomesoplenty:glowflower": {
+      "profile": 1,
+      "output": "biomesoplenty:glowflower"
+    },
+    "biomesoplenty:glowshroom": {
+      "profile": 6,
+      "output": "biomesoplenty:glowshroom"
+    },
+    "biomesoplenty:goldenrod": {
+      "profile": 1,
+      "output": "biomesoplenty:goldenrod"
+    },
+    "biomesoplenty:hellbark_sapling": {
+      "profile": 2,
+      "output": "biomesoplenty:hellbark_log"
+    },
+    "biomesoplenty:high_grass": {
+      "profile": 3,
+      "output": "biomesoplenty:high_grass"
+    },
+    "biomesoplenty:high_grass_plant": {
+      "profile": 3,
+      "output": "biomesoplenty:high_grass_plant"
+    },
+    "biomesoplenty:huge_lily_pad": {
+      "profile": 5,
+      "output": "biomesoplenty:huge_lily_pad"
+    },
+    "biomesoplenty:icy_iris": {
+      "profile": 1,
+      "output": "biomesoplenty:icy_iris"
+    },
+    "biomesoplenty:jacaranda_sapling": {
+      "profile": 2,
+      "output": "biomesoplenty:jacaranda_log"
+    },
+    "biomesoplenty:lavender": {
+      "profile": 1,
+      "output": "biomesoplenty:lavender"
+    },
+    "biomesoplenty:lumaloop": {
+      "profile": 1,
+      "output": "biomesoplenty:lumaloop"
+    },
+    "biomesoplenty:lumaloop_plant": {
+      "profile": 1,
+      "output": "biomesoplenty:lumaloop_plant"
+    },
+    "biomesoplenty:magic_sapling": {
+      "profile": 2,
+      "output": "biomesoplenty:magic_log"
+    },
+    "biomesoplenty:mahogany_sapling": {
+      "profile": 2,
+      "output": "biomesoplenty:mahogany_log"
+    },
+    "biomesoplenty:orange_cosmos": {
+      "profile": 1,
+      "output": "biomesoplenty:orange_cosmos"
+    },
+    "biomesoplenty:orange_maple_leaf_pile": {
+      "profile": 3,
+      "output": "biomesoplenty:orange_maple_leaf_pile"
+    },
+    "biomesoplenty:orange_maple_sapling": {
+      "profile": 2,
+      "output": "biomesoplenty:maple_log"
+    },
+    "biomesoplenty:origin_sapling": {
+      "profile": 2,
+      "output": "minecraft:oak_log"
+    },
+    "biomesoplenty:palm_sapling": {
+      "profile": 2,
+      "output": "biomesoplenty:palm_log"
+    },
+    "biomesoplenty:pine_sapling": {
+      "profile": 2,
+      "output": "biomesoplenty:pine_log"
+    },
+    "biomesoplenty:pink_daffodil": {
+      "profile": 1,
+      "output": "biomesoplenty:pink_daffodil"
+    },
+    "biomesoplenty:pink_hibiscus": {
+      "profile": 1,
+      "output": "biomesoplenty:pink_hibiscus"
+    },
+    "biomesoplenty:rainbow_birch_sapling": {
+      "profile": 2,
+      "output": "minecraft:birch_log"
+    },
+    "biomesoplenty:red_maple_leaf_pile": {
+      "profile": 3,
+      "output": "biomesoplenty:red_maple_leaf_pile"
+    },
+    "biomesoplenty:red_maple_sapling": {
+      "profile": 2,
+      "output": "biomesoplenty:maple_log"
+    },
+    "biomesoplenty:redwood_sapling": {
+      "profile": 2,
+      "output": "biomesoplenty:redwood_log"
+    },
+    "biomesoplenty:reed": {
+      "profile": 5,
+      "output": "biomesoplenty:reed"
+    },
+    "biomesoplenty:rose": {
+      "profile": 1,
+      "output": "biomesoplenty:rose"
+    },
+    "biomesoplenty:sea_oats": {
+      "profile": 1,
+      "output": "biomesoplenty:sea_oats"
+    },
+    "biomesoplenty:snowblossom_sapling": {
+      "profile": 2,
+      "output": "minecraft:cherry_log"
+    },
+    "biomesoplenty:sprout": {
+      "profile": 3,
+      "output": "biomesoplenty:sprout"
+    },
+    "biomesoplenty:tall_lavender": {
+      "profile": 1,
+      "output": "biomesoplenty:tall_lavender"
+    },
+    "biomesoplenty:tall_white_lavender": {
+      "profile": 1,
+      "output": "biomesoplenty:tall_white_lavender"
+    },
+    "biomesoplenty:tiny_cactus": {
+      "profile": 7,
+      "output": "biomesoplenty:tiny_cactus"
+    },
+    "biomesoplenty:toadstool": {
+      "profile": 1,
+      "output": "biomesoplenty:toadstool"
+    },
+    "biomesoplenty:tundra_shrub": {
+      "profile": 4,
+      "output": "biomesoplenty:tundra_shrub"
+    },
+    "biomesoplenty:umbran_sapling": {
+      "profile": 2,
+      "output": "biomesoplenty:umbran_log"
+    },
+    "biomesoplenty:violet": {
+      "profile": 1,
+      "output": "biomesoplenty:violet"
+    },
+    "biomesoplenty:watergrass": {
+      "profile": 5,
+      "output": "biomesoplenty:watergrass"
+    },
+    "biomesoplenty:waterlily": {
+      "profile": 5,
+      "output": "biomesoplenty:waterlily"
+    },
+    "biomesoplenty:white_lavender": {
+      "profile": 1,
+      "output": "biomesoplenty:white_lavender"
+    },
+    "biomesoplenty:white_petals": {
+      "profile": 1,
+      "output": "biomesoplenty:white_petals"
+    },
+    "biomesoplenty:wildflower": {
+      "profile": 1,
+      "output": "biomesoplenty:wildflower"
+    },
+    "biomesoplenty:willow_sapling": {
+      "profile": 2,
+      "output": "biomesoplenty:willow_log"
+    },
+    "biomesoplenty:wilted_lily": {
+      "profile": 1,
+      "output": "biomesoplenty:wilted_lily"
+    },
+    "biomesoplenty:yellow_maple_leaf_pile": {
+      "profile": 3,
+      "output": "biomesoplenty:yellow_maple_leaf_pile"
+    },
+    "biomesoplenty:yellow_maple_sapling": {
+      "profile": 2,
+      "output": "biomesoplenty:maple_log"
+    },
+    "cosmiccore:driftweed_rhizome": {
+      "profile": 1,
+      "output": "cosmiccore:driftweed"
+    },
+    "cosmiccore:rainbow_cane": {
+      "profile": 7,
+      "output": "cosmiccore:rainbow_cane"
+    },
+    "cosmiccore:rockvine_berry": {
+      "profile": 0,
+      "output": "cosmiccore:rockvine_berry"
+    },
+    "cosmiccore:soul_gourd_seeds": {
+      "profile": 1,
+      "output": "cosmiccore:soul_gourd"
+    },
+    "cosmiccore:sporebeans": {
+      "profile": 1,
+      "output": "cosmiccore:sporebeans"
+    },
+    "farmersdelight:brown_mushroom_colony": {
+      "profile": 6,
+      "output": "farmersdelight:brown_mushroom_colony"
+    },
+    "farmersdelight:cabbage_seeds": {
+      "profile": 7,
+      "output": "farmersdelight:cabbage"
+    },
+    "farmersdelight:onion": {
+      "profile": 7,
+      "output": "farmersdelight:onion"
+    },
+    "farmersdelight:red_mushroom_colony": {
+      "profile": 6,
+      "output": "farmersdelight:red_mushroom_colony"
+    },
+    "farmersdelight:rice": {
+      "profile": 7,
+      "output": "farmersdelight:rice"
+    },
+    "farmersdelight:sandy_shrub": {
+      "profile": 4,
+      "output": "farmersdelight:sandy_shrub"
+    },
+    "farmersdelight:tomato_seeds": {
+      "profile": 7,
+      "output": "farmersdelight:tomato"
+    },
+    "gtceu:rubber_sapling": {
+      "profile": 2,
+      "output": "gtceu:rubber_log"
+    },
+    "legendarysurvivaloverhaul:ice_fern_seeds": {
+      "profile": 3,
+      "output": "legendarysurvivaloverhaul:ice_fern_leaf"
+    },
+    "legendarysurvivaloverhaul:sun_fern_seeds": {
+      "profile": 3,
+      "output": "legendarysurvivaloverhaul:sun_fern_leaf"
+    },
+    "legendarysurvivaloverhaul:water_plant_seeds": {
+      "profile": 5,
+      "output": "legendarysurvivaloverhaul:water_plant_seeds"
+    },
+    "malum:azure_runewood_sapling": {
+      "profile": 2,
+      "output": "malum:runewood_log",
+      "additional": [
+        {
+          "item": "malum:runic_sapball",
+          "amount": 1
+        }
+      ]
+    },
+    "malum:blighted_gunk": {
+      "profile": 1,
+      "output": "malum:blighted_gunk"
+    },
+    "malum:blightpearl": {
+      "profile": 1,
+      "output": "malum:blightpearl"
+    },
+    "malum:blightroot": {
+      "profile": 1,
+      "output": "malum:blightroot"
+    },
+    "malum:runewood_sapling": {
+      "profile": 2,
+      "output": "malum:runewood_log",
+      "additional": [
+        {
+          "item": "malum:runic_sapball",
+          "amount": 1
+        }
+      ]
+    },
+    "malum:soulwood_sapling": {
+      "profile": 2,
+      "output": "malum:soulwood_log",
+      "additional": [
+        {
+          "item": "malum:cursed_sapball",
+          "amount": 1
+        }
+      ]
+    },
+    "malum:strangeroot": {
+      "profile": 1,
+      "output": "malum:strangeroot"
+    },
+    "minecraft:acacia_sapling": {
+      "profile": 2,
+      "output": "minecraft:acacia_log"
+    },
+    "minecraft:allium": {
+      "profile": 1,
+      "output": "minecraft:allium"
+    },
+    "minecraft:azalea": {
+      "profile": 4,
+      "output": "minecraft:azalea"
+    },
+    "minecraft:azure_bluet": {
+      "profile": 1,
+      "output": "minecraft:azure_bluet"
+    },
+    "minecraft:bamboo": {
+      "profile": 7,
+      "output": "minecraft:bamboo"
+    },
+    "minecraft:beetroot_seeds": {
+      "profile": 7,
+      "output": "minecraft:beetroot"
+    },
+    "minecraft:birch_sapling": {
+      "profile": 2,
+      "output": "minecraft:birch_log"
+    },
+    "minecraft:blue_orchid": {
+      "profile": 1,
+      "output": "minecraft:blue_orchid"
+    },
+    "minecraft:brown_mushroom": {
+      "profile": 6,
+      "output": "minecraft:brown_mushroom"
+    },
+    "minecraft:cactus": {
+      "profile": 7,
+      "output": "minecraft:cactus"
+    },
+    "minecraft:carrot": {
+      "profile": 7,
+      "output": "minecraft:carrot"
+    },
+    "minecraft:cherry_sapling": {
+      "profile": 2,
+      "output": "minecraft:cherry_log"
+    },
+    "minecraft:cocoa_beans": {
+      "profile": 1,
+      "output": "minecraft:cocoa_beans"
+    },
+    "minecraft:cornflower": {
+      "profile": 1,
+      "output": "minecraft:cornflower"
+    },
+    "minecraft:crimson_fungus": {
+      "profile": 6,
+      "output": "minecraft:crimson_fungus"
+    },
+    "minecraft:crimson_roots": {
+      "profile": 3,
+      "output": "minecraft:crimson_roots"
+    },
+    "minecraft:dandelion": {
+      "profile": 1,
+      "output": "minecraft:dandelion"
+    },
+    "minecraft:dark_oak_sapling": {
+      "profile": 2,
+      "output": "minecraft:dark_oak_log"
+    },
+    "minecraft:dead_bush": {
+      "profile": 4,
+      "output": "minecraft:dead_bush"
+    },
+    "minecraft:fern": {
+      "profile": 3,
+      "output": "minecraft:fern"
+    },
+    "minecraft:flowering_azalea": {
+      "profile": 4,
+      "output": "minecraft:flowering_azalea"
+    },
+    "minecraft:glow_berries": {
+      "profile": 0,
+      "output": "minecraft:glow_berries"
+    },
+    "minecraft:jungle_sapling": {
+      "profile": 2,
+      "output": "minecraft:jungle_log"
+    },
+    "minecraft:kelp": {
+      "profile": 5,
+      "output": "minecraft:kelp"
+    },
+    "minecraft:large_fern": {
+      "profile": 3,
+      "output": "minecraft:large_fern"
+    },
+    "minecraft:lilac": {
+      "profile": 1,
+      "output": "minecraft:lilac"
+    },
+    "minecraft:lily_of_the_valley": {
+      "profile": 1,
+      "output": "minecraft:lily_of_the_valley"
+    },
+    "minecraft:lily_pad": {
+      "profile": 5,
+      "output": "minecraft:lily_pad"
+    },
+    "minecraft:mangrove_propagule": {
+      "profile": 2,
+      "output": "minecraft:mangrove_log"
+    },
+    "minecraft:melon_seeds": {
+      "profile": 0,
+      "output": "minecraft:melon_slice"
+    },
+    "minecraft:nether_sprouts": {
+      "profile": 3,
+      "output": "minecraft:nether_sprouts"
+    },
+    "minecraft:nether_wart": {
+      "profile": 1,
+      "output": "minecraft:nether_wart"
+    },
+    "minecraft:oak_sapling": {
+      "profile": 2,
+      "output": "minecraft:oak_log"
+    },
+    "minecraft:orange_tulip": {
+      "profile": 1,
+      "output": "minecraft:orange_tulip"
+    },
+    "minecraft:oxeye_daisy": {
+      "profile": 1,
+      "output": "minecraft:oxeye_daisy"
+    },
+    "minecraft:peony": {
+      "profile": 1,
+      "output": "minecraft:peony"
+    },
+    "minecraft:pink_petals": {
+      "profile": 1,
+      "output": "minecraft:pink_petals"
+    },
+    "minecraft:pink_tulip": {
+      "profile": 1,
+      "output": "minecraft:pink_tulip"
+    },
+    "minecraft:pitcher_pod": {
+      "profile": 0,
+      "output": "minecraft:pitcher_plant"
+    },
+    "minecraft:poppy": {
+      "profile": 1,
+      "output": "minecraft:poppy"
+    },
+    "minecraft:potato": {
+      "profile": 7,
+      "output": "minecraft:potato"
+    },
+    "minecraft:pumpkin_seeds": {
+      "profile": 0,
+      "output": "minecraft:pumpkin"
+    },
+    "minecraft:red_mushroom": {
+      "profile": 6,
+      "output": "minecraft:red_mushroom"
+    },
+    "minecraft:red_tulip": {
+      "profile": 1,
+      "output": "minecraft:red_tulip"
+    },
+    "minecraft:rose_bush": {
+      "profile": 4,
+      "output": "minecraft:rose_bush"
+    },
+    "minecraft:sea_pickle": {
+      "profile": 5,
+      "output": "minecraft:sea_pickle"
+    },
+    "minecraft:seagrass": {
+      "profile": 5,
+      "output": "minecraft:seagrass"
+    },
+    "minecraft:short_grass": {
+      "profile": 3,
+      "output": "minecraft:short_grass"
+    },
+    "minecraft:small_dripleaf": {
+      "profile": 5,
+      "output": "minecraft:small_dripleaf"
+    },
+    "minecraft:spruce_sapling": {
+      "profile": 2,
+      "output": "minecraft:spruce_log"
+    },
+    "minecraft:sugar_cane": {
+      "profile": 7,
+      "output": "minecraft:sugar_cane"
+    },
+    "minecraft:sunflower": {
+      "profile": 1,
+      "output": "minecraft:sunflower"
+    },
+    "minecraft:sweet_berries": {
+      "profile": 0,
+      "output": "minecraft:sweet_berries"
+    },
+    "minecraft:tall_grass": {
+      "profile": 3,
+      "output": "minecraft:tall_grass"
+    },
+    "minecraft:torchflower_seeds": {
+      "profile": 1,
+      "output": "minecraft:torchflower"
+    },
+    "minecraft:twisting_vines": {
+      "profile": 7,
+      "output": "minecraft:twisting_vines"
+    },
+    "minecraft:warped_fungus": {
+      "profile": 6,
+      "output": "minecraft:warped_fungus"
+    },
+    "minecraft:warped_roots": {
+      "profile": 3,
+      "output": "minecraft:warped_roots"
+    },
+    "minecraft:weeping_vines": {
+      "profile": 7,
+      "output": "minecraft:weeping_vines"
+    },
+    "minecraft:wheat_seeds": {
+      "profile": 7,
+      "output": "minecraft:wheat"
+    },
+    "minecraft:white_tulip": {
+      "profile": 1,
+      "output": "minecraft:white_tulip"
+    },
+    "minecraft:wither_rose": {
+      "profile": 1,
+      "output": "minecraft:wither_rose"
+    },
+    "mynethersdelight:bullet_pepper": {
+      "profile": 1,
+      "output": "mynethersdelight:bullet_pepper"
+    },
+    "mynethersdelight:crimson_fungus_colony": {
+      "profile": 6,
+      "output": "mynethersdelight:crimson_fungus_colony"
+    },
+    "mynethersdelight:powder_cannon": {
+      "profile": 1,
+      "output": "mynethersdelight:powder_cannon"
+    },
+    "mynethersdelight:warped_fungus_colony": {
+      "profile": 6,
+      "output": "mynethersdelight:warped_fungus_colony"
+    },
+    "neovitae:strong_tau": {
+      "profile": 1,
+      "output": "neovitae:strong_tau"
+    },
+    "neovitae:weak_tau": {
+      "profile": 1,
+      "output": "neovitae:weak_tau"
+    },
+    "occultism:datura_seeds": {
+      "profile": 1,
+      "output": "occultism:datura"
+    },
+    "occultism:otherflower": {
+      "profile": 1,
+      "output": "occultism:otherflower"
+    },
+    "occultism:otherflower_natural": {
+      "profile": 1,
+      "output": "occultism:otherflower_natural"
+    },
+    "occultism:otherworld_sapling": {
+      "profile": 2,
+      "output": "occultism:otherworld_log"
+    },
+    "occultism:otherworld_sapling_natural": {
+      "profile": 2,
+      "output": "occultism:otherworld_log_natural"
+    },
+    "regions_unexplored:acacia_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:acacia_shrub"
+    },
+    "regions_unexplored:alpha_dandelion": {
+      "profile": 1,
+      "output": "regions_unexplored:alpha_dandelion"
+    },
+    "regions_unexplored:alpha_rose": {
+      "profile": 1,
+      "output": "regions_unexplored:alpha_rose"
+    },
+    "regions_unexplored:alpha_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:alpha_log"
+    },
+    "regions_unexplored:apple_oak_sapling": {
+      "profile": 2,
+      "output": "minecraft:oak_log"
+    },
+    "regions_unexplored:ashen_grass": {
+      "profile": 3,
+      "output": "regions_unexplored:ashen_grass"
+    },
+    "regions_unexplored:ashen_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:ashen_log"
+    },
+    "regions_unexplored:ashen_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:ashen_shrub"
+    },
+    "regions_unexplored:aster": {
+      "profile": 1,
+      "output": "regions_unexplored:aster"
+    },
+    "regions_unexplored:bamboo_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:bamboo_log"
+    },
+    "regions_unexplored:baobab_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:baobab_log"
+    },
+    "regions_unexplored:baobab_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:baobab_shrub"
+    },
+    "regions_unexplored:barley": {
+      "profile": 3,
+      "output": "regions_unexplored:barley"
+    },
+    "regions_unexplored:barrel_cactus": {
+      "profile": 7,
+      "output": "regions_unexplored:barrel_cactus"
+    },
+    "regions_unexplored:birch_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:birch_shrub"
+    },
+    "regions_unexplored:black_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:black_snowbelle"
+    },
+    "regions_unexplored:blackstone_cluster": {
+      "profile": 1,
+      "output": "regions_unexplored:blackstone_cluster"
+    },
+    "regions_unexplored:blackwood_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:blackwood_log"
+    },
+    "regions_unexplored:blackwood_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:blackwood_shrub"
+    },
+    "regions_unexplored:bladed_grass": {
+      "profile": 3,
+      "output": "regions_unexplored:bladed_grass"
+    },
+    "regions_unexplored:bladed_tall_grass": {
+      "profile": 3,
+      "output": "regions_unexplored:bladed_tall_grass"
+    },
+    "regions_unexplored:bleeding_heart": {
+      "profile": 1,
+      "output": "regions_unexplored:bleeding_heart"
+    },
+    "regions_unexplored:blue_bioshroom": {
+      "profile": 6,
+      "output": "regions_unexplored:blue_bioshroom"
+    },
+    "regions_unexplored:blue_lupine": {
+      "profile": 1,
+      "output": "regions_unexplored:blue_lupine"
+    },
+    "regions_unexplored:blue_magnolia_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:magnolia_log"
+    },
+    "regions_unexplored:blue_magnolia_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:blue_magnolia_shrub"
+    },
+    "regions_unexplored:blue_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:blue_snowbelle"
+    },
+    "regions_unexplored:brimsprout": {
+      "profile": 3,
+      "output": "regions_unexplored:brimsprout"
+    },
+    "regions_unexplored:brimwood_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:brimwood_log"
+    },
+    "regions_unexplored:brimwood_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:brimwood_shrub"
+    },
+    "regions_unexplored:brown_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:brown_snowbelle"
+    },
+    "regions_unexplored:cattail": {
+      "profile": 5,
+      "output": "regions_unexplored:cattail"
+    },
+    "regions_unexplored:cave_hyssop": {
+      "profile": 1,
+      "output": "regions_unexplored:cave_hyssop"
+    },
+    "regions_unexplored:cherry_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:cherry_shrub"
+    },
+    "regions_unexplored:clover": {
+      "profile": 3,
+      "output": "regions_unexplored:clover"
+    },
+    "regions_unexplored:cobalt_earlight": {
+      "profile": 1,
+      "output": "regions_unexplored:cobalt_earlight"
+    },
+    "regions_unexplored:cobalt_roots": {
+      "profile": 3,
+      "output": "regions_unexplored:cobalt_roots"
+    },
+    "regions_unexplored:cobalt_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:cobalt_log"
+    },
+    "regions_unexplored:corpse_flower": {
+      "profile": 1,
+      "output": "regions_unexplored:corpse_flower"
+    },
+    "regions_unexplored:cyan_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:cyan_snowbelle"
+    },
+    "regions_unexplored:cypress_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:cypress_log"
+    },
+    "regions_unexplored:cypress_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:cypress_shrub"
+    },
+    "regions_unexplored:daisy": {
+      "profile": 1,
+      "output": "regions_unexplored:daisy"
+    },
+    "regions_unexplored:dark_oak_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:dark_oak_shrub"
+    },
+    "regions_unexplored:day_lily": {
+      "profile": 1,
+      "output": "regions_unexplored:day_lily"
+    },
+    "regions_unexplored:dead_pine_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:pine_log"
+    },
+    "regions_unexplored:dead_pine_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:dead_pine_shrub"
+    },
+    "regions_unexplored:dead_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:dead_log"
+    },
+    "regions_unexplored:dead_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:dead_shrub"
+    },
+    "regions_unexplored:dead_steppe_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:dead_steppe_shrub"
+    },
+    "regions_unexplored:dorcel": {
+      "profile": 1,
+      "output": "regions_unexplored:dorcel"
+    },
+    "regions_unexplored:dropleaf": {
+      "profile": 5,
+      "output": "regions_unexplored:dropleaf"
+    },
+    "regions_unexplored:duckweed": {
+      "profile": 5,
+      "output": "regions_unexplored:duckweed"
+    },
+    "regions_unexplored:duskmelon_slice": {
+      "profile": 0,
+      "output": "regions_unexplored:duskmelon_slice"
+    },
+    "regions_unexplored:dusktrap": {
+      "profile": 1,
+      "output": "regions_unexplored:dusktrap"
+    },
+    "regions_unexplored:elephant_ear": {
+      "profile": 1,
+      "output": "regions_unexplored:elephant_ear"
+    },
+    "regions_unexplored:eucalyptus_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:eucalyptus_log"
+    },
+    "regions_unexplored:eucalyptus_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:eucalyptus_shrub"
+    },
+    "regions_unexplored:felicia_daisy": {
+      "profile": 1,
+      "output": "regions_unexplored:felicia_daisy"
+    },
+    "regions_unexplored:fireweed": {
+      "profile": 1,
+      "output": "regions_unexplored:fireweed"
+    },
+    "regions_unexplored:flowering_lily_pad": {
+      "profile": 5,
+      "output": "regions_unexplored:flowering_lily_pad"
+    },
+    "regions_unexplored:flowering_sapling": {
+      "profile": 2,
+      "output": "minecraft:oak_log"
+    },
+    "regions_unexplored:flowering_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:flowering_shrub"
+    },
+    "regions_unexplored:frozen_grass": {
+      "profile": 3,
+      "output": "regions_unexplored:frozen_grass"
+    },
+    "regions_unexplored:glister_bulb": {
+      "profile": 1,
+      "output": "regions_unexplored:glister_bulb"
+    },
+    "regions_unexplored:glister_spire": {
+      "profile": 1,
+      "output": "regions_unexplored:glister_spire"
+    },
+    "regions_unexplored:glistering_bloom": {
+      "profile": 1,
+      "output": "regions_unexplored:glistering_bloom"
+    },
+    "regions_unexplored:glistering_fern": {
+      "profile": 3,
+      "output": "regions_unexplored:glistering_fern"
+    },
+    "regions_unexplored:glistering_ivy": {
+      "profile": 1,
+      "output": "regions_unexplored:glistering_ivy"
+    },
+    "regions_unexplored:glistering_sprout": {
+      "profile": 3,
+      "output": "regions_unexplored:glistering_sprout"
+    },
+    "regions_unexplored:golden_larch_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:larch_log"
+    },
+    "regions_unexplored:golden_larch_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:golden_larch_shrub"
+    },
+    "regions_unexplored:grass_sprouts": {
+      "profile": 3,
+      "output": "regions_unexplored:grass_sprouts"
+    },
+    "regions_unexplored:gray_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:gray_snowbelle"
+    },
+    "regions_unexplored:green_bioshroom": {
+      "profile": 6,
+      "output": "regions_unexplored:green_bioshroom"
+    },
+    "regions_unexplored:green_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:green_snowbelle"
+    },
+    "regions_unexplored:hanging_earlight_fruit": {
+      "profile": 0,
+      "output": "regions_unexplored:hanging_earlight_fruit"
+    },
+    "regions_unexplored:hibiscus": {
+      "profile": 1,
+      "output": "regions_unexplored:hibiscus"
+    },
+    "regions_unexplored:hyacinth_bloom": {
+      "profile": 1,
+      "output": "regions_unexplored:hyacinth_bloom"
+    },
+    "regions_unexplored:hyssop": {
+      "profile": 1,
+      "output": "regions_unexplored:hyssop"
+    },
+    "regions_unexplored:joshua_leaves": {
+      "profile": 3,
+      "output": "regions_unexplored:joshua_leaves"
+    },
+    "regions_unexplored:joshua_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:joshua_log"
+    },
+    "regions_unexplored:joshua_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:joshua_shrub"
+    },
+    "regions_unexplored:jungle_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:jungle_shrub"
+    },
+    "regions_unexplored:kapok_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:kapok_log"
+    },
+    "regions_unexplored:kapok_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:kapok_shrub"
+    },
+    "regions_unexplored:kapok_vines": {
+      "profile": 7,
+      "output": "regions_unexplored:kapok_vines"
+    },
+    "regions_unexplored:larch_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:larch_log"
+    },
+    "regions_unexplored:larch_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:larch_shrub"
+    },
+    "regions_unexplored:large_prismarite_cluster": {
+      "profile": 1,
+      "output": "regions_unexplored:large_prismarite_cluster"
+    },
+    "regions_unexplored:lavender_wisteria_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:wisteria_log"
+    },
+    "regions_unexplored:lavender_wisteria_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:lavender_wisteria_shrub"
+    },
+    "regions_unexplored:light_blue_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:light_blue_snowbelle"
+    },
+    "regions_unexplored:light_gray_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:light_gray_snowbelle"
+    },
+    "regions_unexplored:lime_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:lime_snowbelle"
+    },
+    "regions_unexplored:magenta_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:magenta_snowbelle"
+    },
+    "regions_unexplored:magnolia_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:magnolia_log"
+    },
+    "regions_unexplored:magnolia_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:magnolia_shrub"
+    },
+    "regions_unexplored:mallow": {
+      "profile": 1,
+      "output": "regions_unexplored:mallow"
+    },
+    "regions_unexplored:mangrove_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:mangrove_shrub"
+    },
+    "regions_unexplored:maple_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:maple_log"
+    },
+    "regions_unexplored:maple_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:maple_shrub"
+    },
+    "regions_unexplored:meadow_sage": {
+      "profile": 1,
+      "output": "regions_unexplored:meadow_sage"
+    },
+    "regions_unexplored:mycotoxic_daisy": {
+      "profile": 1,
+      "output": "regions_unexplored:mycotoxic_daisy"
+    },
+    "regions_unexplored:mycotoxic_grass": {
+      "profile": 3,
+      "output": "regions_unexplored:mycotoxic_grass"
+    },
+    "regions_unexplored:mycotoxic_mushrooms": {
+      "profile": 6,
+      "output": "regions_unexplored:mycotoxic_mushrooms"
+    },
+    "regions_unexplored:oak_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:oak_shrub"
+    },
+    "regions_unexplored:orange_coneflower": {
+      "profile": 1,
+      "output": "regions_unexplored:orange_coneflower"
+    },
+    "regions_unexplored:orange_maple_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:maple_log"
+    },
+    "regions_unexplored:orange_maple_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:orange_maple_shrub"
+    },
+    "regions_unexplored:orange_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:orange_snowbelle"
+    },
+    "regions_unexplored:palm_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:palm_log"
+    },
+    "regions_unexplored:palm_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:palm_shrub"
+    },
+    "regions_unexplored:pine_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:pine_log"
+    },
+    "regions_unexplored:pine_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:pine_shrub"
+    },
+    "regions_unexplored:pink_bioshroom": {
+      "profile": 6,
+      "output": "regions_unexplored:pink_bioshroom"
+    },
+    "regions_unexplored:pink_lupine": {
+      "profile": 1,
+      "output": "regions_unexplored:pink_lupine"
+    },
+    "regions_unexplored:pink_magnolia_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:magnolia_log"
+    },
+    "regions_unexplored:pink_magnolia_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:pink_magnolia_shrub"
+    },
+    "regions_unexplored:pink_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:pink_snowbelle"
+    },
+    "regions_unexplored:poppy_bush": {
+      "profile": 4,
+      "output": "regions_unexplored:poppy_bush"
+    },
+    "regions_unexplored:prismarite_cluster": {
+      "profile": 1,
+      "output": "regions_unexplored:prismarite_cluster"
+    },
+    "regions_unexplored:prismoss_sprout": {
+      "profile": 3,
+      "output": "regions_unexplored:prismoss_sprout"
+    },
+    "regions_unexplored:purple_coneflower": {
+      "profile": 1,
+      "output": "regions_unexplored:purple_coneflower"
+    },
+    "regions_unexplored:purple_lupine": {
+      "profile": 1,
+      "output": "regions_unexplored:purple_lupine"
+    },
+    "regions_unexplored:purple_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:purple_snowbelle"
+    },
+    "regions_unexplored:red_lupine": {
+      "profile": 1,
+      "output": "regions_unexplored:red_lupine"
+    },
+    "regions_unexplored:red_maple_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:maple_log"
+    },
+    "regions_unexplored:red_maple_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:red_maple_shrub"
+    },
+    "regions_unexplored:red_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:red_snowbelle"
+    },
+    "regions_unexplored:redstone_bud": {
+      "profile": 1,
+      "output": "regions_unexplored:redstone_bud"
+    },
+    "regions_unexplored:redstone_bulb": {
+      "profile": 1,
+      "output": "regions_unexplored:redstone_bulb"
+    },
+    "regions_unexplored:redwood_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:redwood_log"
+    },
+    "regions_unexplored:redwood_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:redwood_shrub"
+    },
+    "regions_unexplored:saguaro_cactus_flower": {
+      "profile": 7,
+      "output": "regions_unexplored:saguaro_cactus_flower"
+    },
+    "regions_unexplored:salmon_poppy": {
+      "profile": 1,
+      "output": "regions_unexplored:salmon_poppy"
+    },
+    "regions_unexplored:salmon_poppy_bush": {
+      "profile": 4,
+      "output": "regions_unexplored:salmon_poppy_bush"
+    },
+    "regions_unexplored:salmon_wisteria_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:wisteria_log"
+    },
+    "regions_unexplored:salmon_wisteria_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:salmon_wisteria_shrub"
+    },
+    "regions_unexplored:salmonberry": {
+      "profile": 0,
+      "output": "regions_unexplored:salmonberry"
+    },
+    "regions_unexplored:sandy_grass": {
+      "profile": 3,
+      "output": "regions_unexplored:sandy_grass"
+    },
+    "regions_unexplored:sandy_tall_grass": {
+      "profile": 3,
+      "output": "regions_unexplored:sandy_tall_grass"
+    },
+    "regions_unexplored:silver_birch_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:silver_birch_log"
+    },
+    "regions_unexplored:silver_birch_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:silver_birch_shrub"
+    },
+    "regions_unexplored:sky_wisteria_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:wisteria_log"
+    },
+    "regions_unexplored:sky_wisteria_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:sky_wisteria_shrub"
+    },
+    "regions_unexplored:small_desert_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:small_desert_shrub"
+    },
+    "regions_unexplored:small_oak_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:small_oak_log"
+    },
+    "regions_unexplored:socotra_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:socotra_log"
+    },
+    "regions_unexplored:socotra_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:socotra_shrub"
+    },
+    "regions_unexplored:spruce_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:spruce_shrub"
+    },
+    "regions_unexplored:steppe_grass": {
+      "profile": 3,
+      "output": "regions_unexplored:steppe_grass"
+    },
+    "regions_unexplored:steppe_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:steppe_shrub"
+    },
+    "regions_unexplored:steppe_tall_grass": {
+      "profile": 3,
+      "output": "regions_unexplored:steppe_tall_grass"
+    },
+    "regions_unexplored:tall_blue_bioshroom": {
+      "profile": 6,
+      "output": "regions_unexplored:tall_blue_bioshroom"
+    },
+    "regions_unexplored:tall_cobalt_earlight": {
+      "profile": 1,
+      "output": "regions_unexplored:tall_cobalt_earlight"
+    },
+    "regions_unexplored:tall_green_bioshroom": {
+      "profile": 6,
+      "output": "regions_unexplored:tall_green_bioshroom"
+    },
+    "regions_unexplored:tall_pink_bioshroom": {
+      "profile": 6,
+      "output": "regions_unexplored:tall_pink_bioshroom"
+    },
+    "regions_unexplored:tall_yellow_bioshroom": {
+      "profile": 6,
+      "output": "regions_unexplored:tall_yellow_bioshroom"
+    },
+    "regions_unexplored:tassel": {
+      "profile": 1,
+      "output": "regions_unexplored:tassel"
+    },
+    "regions_unexplored:tsubaki": {
+      "profile": 1,
+      "output": "regions_unexplored:tsubaki"
+    },
+    "regions_unexplored:waratah": {
+      "profile": 1,
+      "output": "regions_unexplored:waratah"
+    },
+    "regions_unexplored:white_magnolia_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:magnolia_log"
+    },
+    "regions_unexplored:white_magnolia_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:white_magnolia_shrub"
+    },
+    "regions_unexplored:white_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:white_snowbelle"
+    },
+    "regions_unexplored:white_trillium": {
+      "profile": 1,
+      "output": "regions_unexplored:white_trillium"
+    },
+    "regions_unexplored:willow_sapling": {
+      "profile": 2,
+      "output": "regions_unexplored:willow_log"
+    },
+    "regions_unexplored:willow_shrub": {
+      "profile": 4,
+      "output": "regions_unexplored:willow_shrub"
+    },
+    "regions_unexplored:wilting_trillium": {
+      "profile": 1,
+      "output": "regions_unexplored:wilting_trillium"
+    },
+    "regions_unexplored:windswept_grass": {
+      "profile": 3,
+      "output": "regions_unexplored:windswept_grass"
+    },
+    "regions_unexplored:yellow_bioshroom": {
+      "profile": 6,
+      "output": "regions_unexplored:yellow_bioshroom"
+    },
+    "regions_unexplored:yellow_lupine": {
+      "profile": 1,
+      "output": "regions_unexplored:yellow_lupine"
+    },
+    "regions_unexplored:yellow_snowbelle": {
+      "profile": 1,
+      "output": "regions_unexplored:yellow_snowbelle"
+    },
+    "undergarden:amorous_bristle": {
+      "profile": 1,
+      "output": "undergarden:amorous_bristle"
+    },
+    "undergarden:ashen_deepturf": {
+      "profile": 1,
+      "output": "undergarden:ashen_deepturf"
+    },
+    "undergarden:blisterberry": {
+      "profile": 0,
+      "output": "undergarden:blisterberry"
+    },
+    "undergarden:blood_mushroom": {
+      "profile": 6,
+      "output": "undergarden:blood_mushroom"
+    },
+    "undergarden:butterbunch": {
+      "profile": 1,
+      "output": "undergarden:butterbunch"
+    },
+    "undergarden:deepturf": {
+      "profile": 1,
+      "output": "undergarden:deepturf"
+    },
+    "undergarden:ditchbulb": {
+      "profile": 1,
+      "output": "undergarden:ditchbulb"
+    },
+    "undergarden:droopvine_item": {
+      "profile": 7,
+      "output": "undergarden:droopvine_item"
+    },
+    "undergarden:frozen_deepturf": {
+      "profile": 1,
+      "output": "undergarden:frozen_deepturf"
+    },
+    "undergarden:glitterkelp": {
+      "profile": 5,
+      "output": "undergarden:glitterkelp"
+    },
+    "undergarden:gloomgourd_seeds": {
+      "profile": 1,
+      "output": "undergarden:gloomgourd_seeds"
+    },
+    "undergarden:grongle_sapling": {
+      "profile": 2,
+      "output": "undergarden:grongle_log"
+    },
+    "undergarden:indigo_mushroom": {
+      "profile": 6,
+      "output": "undergarden:indigo_mushroom"
+    },
+    "undergarden:ink_mushroom": {
+      "profile": 6,
+      "output": "undergarden:ink_mushroom"
+    },
+    "undergarden:miserabell": {
+      "profile": 1,
+      "output": "undergarden:miserabell"
+    },
+    "undergarden:puff_mushroom": {
+      "profile": 6,
+      "output": "undergarden:puff_mushroom"
+    },
+    "undergarden:shimmerweed": {
+      "profile": 1,
+      "output": "undergarden:shimmerweed"
+    },
+    "undergarden:smogstem_sapling": {
+      "profile": 2,
+      "output": "undergarden:smogstem_log"
+    },
+    "undergarden:tall_deepturf": {
+      "profile": 1,
+      "output": "undergarden:tall_deepturf"
+    },
+    "undergarden:tall_shimmerweed": {
+      "profile": 1,
+      "output": "undergarden:tall_shimmerweed"
+    },
+    "undergarden:underbeans": {
+      "profile": 1,
+      "output": "undergarden:underbeans"
+    },
+    "undergarden:veil_mushroom": {
+      "profile": 6,
+      "output": "undergarden:veil_mushroom"
+    },
+    "undergarden:wigglewood_sapling": {
+      "profile": 2,
+      "output": "undergarden:wigglewood_log"
+    },
+    "upgrade_aquatic:beachgrass": {
+      "profile": 3,
+      "output": "upgrade_aquatic:beachgrass"
+    },
+    "upgrade_aquatic:flowering_rush": {
+      "profile": 5,
+      "output": "upgrade_aquatic:flowering_rush"
+    },
+    "upgrade_aquatic:mulberry": {
+      "profile": 0,
+      "output": "upgrade_aquatic:mulberry"
+    },
+    "upgrade_aquatic:pink_searocket": {
+      "profile": 1,
+      "output": "upgrade_aquatic:pink_searocket"
+    },
+    "upgrade_aquatic:river_sapling": {
+      "profile": 2,
+      "output": "upgrade_aquatic:river_log"
+    },
+    "upgrade_aquatic:tall_beachgrass": {
+      "profile": 3,
+      "output": "upgrade_aquatic:tall_beachgrass"
+    },
+    "upgrade_aquatic:white_searocket": {
+      "profile": 1,
+      "output": "upgrade_aquatic:white_searocket"
+    }
+  }
+}
