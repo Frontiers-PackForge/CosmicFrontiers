@@ -20,9 +20,11 @@ StartupEvents.registry('gtceu:material', event => {
         )
 
     event.create('gtceu:ionized_fulgorinth')
-        .color(0x083545).secondaryColor(0x673582)
+        .color(0xAC68C4).secondaryColor(0x684478)
         .ingot()
-        .iconSet(GTMaterialIconSet.ROUGH)
+        .liquid(new GTFluidBuilder().temperature(3600))
+        .blastTemp(3600)
+        .iconSet(GTMaterialIconSet.SHINY)
         .flags(
             GTMaterialFlags.GENERATE_PLATE,
             GTMaterialFlags.GENERATE_ROD,
@@ -34,9 +36,12 @@ StartupEvents.registry('gtceu:material', event => {
             GTMaterialFlags.GENERATE_SPRING,
             GTMaterialFlags.GENERATE_SPRING_SMALL,
             GTMaterialFlags.GENERATE_FOIL,
-            GTMaterialFlags.NO_SMELTING,
             GTMaterialFlags.GENERATE_FRAME
         )
 
+    event.create('gtceu:fulgurite')
+        .dust()
+        .color(0x761072).secondaryColor(0x580055)
+        .iconSet(GTMaterialIconSet.ROUGH)
 
 })

@@ -1,5 +1,22 @@
 ServerEvents.recipes(event => {
-    const canonicalControllerRecipes = ['gtceu:shaped/large_spooler','gtceu:shaped/large_welder','gtceu:shaped/large_macerator', 'gtceu:shaped/large_arc_smelter', 'gtceu:shaped/large_ore_washer', 'gtceu:shaped/large_sifter', 'gtceu:shaped/large_engraver', 'gtceu:shaped/large_packer', 'gtceu:shaped/large_mixer', 'gtceu:shaped/large_centrifuge', 'gtceu:shaped/large_assembler', 'gtceu:shaped/large_electrolyzer', 'gtceu:shaped/large_electromagnet', 'gtceu:shaped/large_autoclave', 'gtceu:shaped/large_material_press', 'gtceu:shaped/large_brewer', 'gtceu:shaped/large_cutter', 'gtceu:shaped/large_distillery', 'gtceu:shaped/large_extractor', 'gtceu:shaped/large_extruder']
+    const Components = ['electric_motor', 'electric_pump', 'conveyor_module', 'electric_piston', 'robot_arm', 'sensor', 'emitter', 'field_generator', 'fluid_regulator', 'voltage_coil']
+    const MatSwaps = [
+        ['gtceu:kanthal_double_wire', 'gtceu:nichrome_octal_wire'],
+        ['gtceu:aluminium_double_cable', 'gtceu:kanthal_quadruple_cable'],
+        ['gtceu:aluminium_single_cable', 'gtceu:kanthal_double_cable'],
+        ['gtceu:titanium_rod', 'gtceu:luminized_titanium_rod'],
+        ['gtceu:titanium_plate', 'gtceu:luminized_titanium_plate'],
+        ['gtceu:double_titanium_plate', 'gtceu:double_luminized_titanium_plate'],
+        ['gtceu:small_titanium_gear', 'gtceu:small_luminized_titanium_gear'],
+        ['gtceu:titanium_normal_fluid_pipe', 'gtceu:polytetrafluoroethylene_normal_fluid_pipe']
+    ]
+    Components.forEach(component => {
+        MatSwaps.forEach(([original, replacement]) => {
+            event.replaceInput({ output: `gtceu:ev_${component}` }, original, replacement)
+        })
+    })
+
+    const canonicalControllerRecipes = ['gtceu:shaped/large_spooler', 'gtceu:shaped/large_welder', 'gtceu:shaped/large_macerator', 'gtceu:shaped/large_arc_smelter', 'gtceu:shaped/large_ore_washer', 'gtceu:shaped/large_sifter', 'gtceu:shaped/large_engraver', 'gtceu:shaped/large_packer', 'gtceu:shaped/large_mixer', 'gtceu:shaped/large_centrifuge', 'gtceu:shaped/large_assembler', 'gtceu:shaped/large_electrolyzer', 'gtceu:shaped/large_electromagnet', 'gtceu:shaped/large_autoclave', 'gtceu:shaped/large_material_press', 'gtceu:shaped/large_brewer', 'gtceu:shaped/large_cutter', 'gtceu:shaped/large_distillery', 'gtceu:shaped/large_extractor', 'gtceu:shaped/large_extruder']
     canonicalControllerRecipes.forEach(recipe => event.remove({ id: recipe }))
 
     event.shaped('gtceu:large_maceration_tower', ['PCP', 'BXB', 'MKM'], { C: '#gtceu:circuits/ev', P: 'gtceu:tungsten_carbide_plate', B: 'gtceu:ev_electric_piston', M: 'gtceu:ev_electric_motor', X: 'gtceu:ev_macerator', K: 'gtceu:aluminium_single_cable' }).id('frontiers:large_maceration_tower_ev')
@@ -45,5 +62,73 @@ ServerEvents.recipes(event => {
         .inputFluids('144x gtceu:silicone_rubber')
         .EUt(GTValues.V[GTValues.LV], 1)
         .duration(100)
-
+    event.recipes.gtceu.forming_press('frontiers:ethersteel_plated_ash_tiles')
+        .itemInputs('embers:ashen_tile', '2x cosmiccore:double_galvanized_ethersteel_plate')
+        .itemOutputs('cosmiccore:ethersteel_plated_ash_tiles')
+        .EUt(GTValues.VA[GTValues.MV], 2)
+        .duration(300)
+    event.recipes.cosmiccore.essence_reactor('frontiers:dusk_spirit_shard')
+        .itemInputs('malum:eldritch_spirit', 'malum:sacred_spirit', 'malum:wicked_spirit', 'malum:arcane_spirit')
+        .itemOutputs('cosmiccore:dusk_spirit_shard')
+        .EUt(GTValues.VA[GTValues.HV], 4)
+        .duration(340)
+    event.recipes.cosmiccore.essence_reactor('frontiers:dawn_spirit_shard')
+        .itemInputs('malum:aerial_spirit', 'malum:infernal_spirit', 'malum:aqueous_spirit', 'malum:earthen_spirit')
+        .itemOutputs('cosmiccore:dawn_spirit_shard')
+        .EUt(GTValues.VA[GTValues.HV], 4)
+        .duration(340)
+    event.recipes.cosmiccore.imbument_pylon('frontiers:balanced_spirit_crystal')
+        .itemInputs('cosmiccore:dawn_spirit_shard', 'cosmiccore:dusk_spirit_shard', 'neovitae:tabula_aetherea')
+        .itemOutputs('cosmiccore:balanced_spirit_crystal')
+        .EUt(GTValues.VA[GTValues.EV], 4)
+        .duration(230)
+    event.recipes.cosmiccore.essence_reactor('frontiers:balanced_spirit_crystal_cluster')
+        .itemInputs('cosmiccore:balanced_spirit_crystal', 'embers:ember_crystal_cluster', 'minecraft:prismarine_crystals')
+        .itemOutputs('cosmiccore:balanced_spirit_crystal_cluster')
+        .EUt(GTValues.VA[GTValues.EV], 4)
+        .duration(100)
+    event.recipes.gtceu.large_chemical_reactor('frontiers:purple_algae')
+        .itemInputs('32x cosmiccore:red_algae', '32x cosmiccore:blue_algae')
+        .itemOutputs('64x cosmiccore:purple_algae')
+        .inputFluids('500x cosmiccore:world_dew')
+        .EUt(GTValues.VA[GTValues.HV], 4)
+        .duration(400)
+    event.recipes.gtceu.large_chemical_reactor('frontiers:teal_algae')
+        .itemInputs('32x cosmiccore:green_algae', '32x cosmiccore:blue_algae')
+        .itemOutputs('64x cosmiccore:teal_algae')
+        .inputFluids('500x cosmiccore:world_dew')
+        .EUt(GTValues.VA[GTValues.LV], 1)
+        .duration(400)
+    event.recipes.gtceu.large_chemical_reactor('frontiers:brown_algae')
+        .itemInputs('32x cosmiccore:green_algae', '32x cosmiccore:red_algae')
+        .itemOutputs('64x cosmiccore:brown_algae')
+        .inputFluids('500x cosmiccore:world_dew')
+        .EUt(GTValues.VA[GTValues.HV], 1)
+        .duration(400)
+    event.recipes.cosmiccore.bio_lab('frontiers:chromaplast_jelly')
+        .itemInputs('cosmiccore:brown_algae', 'cosmiccore:teal_algae', 'cosmiccore:purple_algae')
+        .itemOutputs('cosmiccore:chromaplast_jelly')
+        .EUt(GTValues.VA[GTValues.HV], 2)
+        .duration(250)
+    event.recipes.cosmiccore.laminator('frontiers:chromaplast_ingot')
+        .itemInputs('gtceu:runed_steel_ingot', 'cosmiccore:chromaplast_jelly')
+        .itemOutputs('gtceu:chromaplast_ingot')
+        .EUt(GTValues.VA[GTValues.HV], 2)
+        .duration(300)
+    event.recipes.cosmiccore.automated_rituals('frontiers:runed_steel_ingot_ritual')
+        .itemInputs('8x gtceu:steel_ingot', '8x gtceu:steel_ingot', '8x gtceu:steel_ingot', '8x gtceu:steel_ingot', '4x occultism:iesnium_ingot', '4x occultism:iesnium_ingot')
+        .itemOutputs('64x gtceu:runed_steel_ingot')
+        .EUt(GTValues.VA[GTValues.EV], 1)
+        .duration(100)
+    event.recipes.gtceu.mixer('frontiers:ionized_fulgorinth_dust')
+        .itemInputs('gtceu:runed_steel_dust', 'gtceu:fulgurite_dust', 'cosmiccore:lumium_dust')
+        .itemOutputs('3x gtceu:ionized_fulgorinth_dust')
+        .EUt(GTValues.VA[GTValues.EV], 2)
+        .duration(440)
+    event.recipes.gtceu.electric_blast_furnace('frontiers:hot_ionized_fulgorinth_ingot')
+        .itemInputs('gtceu:ionized_fulgorinth_dust')
+        .itemOutputs('gtceu:hot_ionized_fulgorinth_ingot')
+        .inputFluids('125x cosmiccore:pale_oil')
+        .EUt(GTValues.V[GTValues.EV], 1)
+        .duration(660)
 })
