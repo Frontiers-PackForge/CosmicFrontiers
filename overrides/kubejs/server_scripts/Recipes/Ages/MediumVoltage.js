@@ -1,4 +1,10 @@
 ServerEvents.recipes(event => {
+    event.recipes.gtceu.assembler('frontiers:lightweight_mechanical_partwork')
+        .itemInputs('gtceu:aluminium_frame', '4x gtceu:small_steel_gear', '4x gtceu:steel_ring', 'gtceu:mv_electric_motor')
+        .itemOutputs('4x cosmiccore:lightweight_mechanical_partwork')
+        .duration(200)
+        .EUt(GTValues.V[GTValues.MV], 1)
+
     event.recipes.gtceu.mixer('frontiers:vibrant_alloy_dust')
         .itemInputs('cosmiccore:energetic_aluminium_dust', 'gtceu:zanite_dust', 'gtceu:ender_pearl_dust')
         .itemOutputs('3x cosmiccore:vibrant_alloy_dust')
@@ -157,7 +163,7 @@ ServerEvents.recipes(event => {
         .blastFurnaceTemp(1800)
         .EUt(GTValues.V[GTValues.MV], 2)
         .duration(300)
-    event.recipes.gtceu.assembler('frontiers:me_computation_bay_casing')
+    event.recipes.gtceu.welder('frontiers:me_computation_bay_casing')
         .itemInputs('cosmiccore:nostium_frame', '6x gtceu:chrysanthium_plate')
         .itemOutputs('cosmiccore:me_computation_bay_casing')
         .EUt(GTValues.V[GTValues.LV], 1)
@@ -235,7 +241,7 @@ ServerEvents.recipes(event => {
     event.recipes.gtceu.assembler('frontiers:mv_input_quintessentia_hatch').itemInputs('gtceu:mv_input_hatch', '2x cosmiccore:nostium_plate', '2x neovitae:tabula_rasa', '#gtceu:circuits/mv').notConsumableItem('neovitae:blood_orb_apprentice').itemOutputs('cosmiccore:mv_input_quintessentia_hatch').EUt(GTValues.V[GTValues.MV], 1).duration(200)
     event.recipes.gtceu.assembler('frontiers:mv_output_quintessentia_hatch').itemInputs('gtceu:mv_output_hatch', '2x cosmiccore:nostium_plate', '2x neovitae:tabula_rasa', '#gtceu:circuits/mv').notConsumableItem('neovitae:blood_orb_apprentice').itemOutputs('cosmiccore:mv_output_quintessentia_hatch').EUt(GTValues.V[GTValues.MV], 1).duration(200)
     event.recipes.gtceu.assembler('frontiers:spawner_holder').itemInputs('gtceu:mv_input_bus', 'enderio:powered_spawner', '4x malum:imitation_flesh', '2x cosmiccore:nostium_plate').notConsumableItem('neovitae:blood_orb_apprentice').itemOutputs('cosmiccore:spawner_holder').EUt(GTValues.V[GTValues.MV], 1).duration(300)
-    event.recipes.gtceu.assembler('frontiers:soul_stained_steel_aluminium_plated_casing')
+    event.recipes.gtceu.welder('frontiers:soul_stained_steel_aluminium_plated_casing')
         .itemInputs('4x malum:soul_stained_steel_plating', '4x gtceu:aluminium_plate')
         .itemOutputs('cosmiccore:soul_stained_steel_aluminium_plated_casing')
         .circuit(6)
@@ -284,7 +290,8 @@ ServerEvents.recipes(event => {
         .duration(300)
 
     event.recipes.gtceu.extruder('frontiers:fiber_mesh_ingot_frame')
-        .itemInputs('28x gtceu:utherium_ceramic_dust', 'gtceu:ingot_extruder_mold')
+        .itemInputs('28x gtceu:utherium_ceramic_dust')
+        .notConsumableItem('gtceu:ingot_extruder_mold')
         .itemOutputs('cosmiccore:fiber_mesh_ingot_frame')
         .EUt(GTValues.V[GTValues.MV], 4)
         .duration(300)

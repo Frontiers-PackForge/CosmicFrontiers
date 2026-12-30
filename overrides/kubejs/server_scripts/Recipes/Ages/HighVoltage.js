@@ -1,4 +1,27 @@
 ServerEvents.recipes(event => {
+    for (const grade of ['light', 'heavy']) {
+        event.forEachRecipe({ id: `gtceu:electromagnetic_separator/sift_${grade}_rare_earth_sludge` }, recipe => {
+            const eu = recipe.json.getAsJsonObject('tickInputs').getAsJsonArray('gtceu:eu').get(0).getAsJsonObject()
+            eu.addProperty('content', GTValues.VA[GTValues.HV])
+            recipe.deserialize(true)
+            recipe.save()
+        })
+    }
+
+    event.shaped('cosmiccore:imbument_pylon', [' A ', 'BCB', 'D D'], {
+        A: 'gtceu:hv_emitter',
+        B: '#gtceu:circuits/iv',
+        C: 'cosmiccore:soul_muted_casing',
+        D: 'cosmiccore:bloodsteel_kuvite_plating'
+    }).id('frontiers:imbument_pylon')
+
+    event.recipes.gtceu.assembler('frontiers:hemophagic_transfuser')
+        .itemInputs('cosmiccore:essence_reactor', '2x gtceu:hv_electric_pump', '4x #gtceu:circuits/iv', '4x cosmiccore:soul_muted_casing')
+        .notConsumableItem('neovitae:blood_orb_magician')
+        .itemOutputs('cosmiccore:hemophagic_transfuser')
+        .duration(400)
+        .EUt(GTValues.V[GTValues.HV], 1)
+
     const hvComponents = ['electric_motor', 'electric_pump', 'conveyor_module', 'electric_piston', 'robot_arm', 'sensor', 'emitter', 'field_generator', 'fluid_regulator', 'voltage_coil']
     const hvMaterialSwaps = [
         ['gtceu:stainless_steel_rod', 'cosmiccore:galvanized_ethersteel_rod'],
@@ -53,6 +76,13 @@ ServerEvents.recipes(event => {
         .EUt(GTValues.VA[GTValues.HV], 4)
         .blastFurnaceTemp(3600)
         .duration(400)
+    event.recipes.gtceu.distillation_tower('frontiers:fermented_biomass_fractionation')
+        .inputFluids('1000x gtceu:fermented_biomass')
+        .outputFluids(['25x gtceu:acetic_acid', '375x minecraft:water', '150x gtceu:ethanol',
+            '150x gtceu:methanol', '100x gtceu:ammonia', '400x gtceu:carbon_dioxide', '600x gtceu:methane'])
+        .duration(75)
+        .EUt(180)
+
     event.recipes.gtceu.distillation_tower('frontiers:potent_mana')
         .inputFluids('1000x cosmiccore:biomana_slurry')
         .outputFluids('1000x gtceu:potent_mana')
@@ -171,7 +201,7 @@ ServerEvents.recipes(event => {
         .circuit(7)
         .duration(240)
         .EUt(GTValues.V[GTValues.HV], 4)
-    event.recipes.gtceu.assembler('frontiers:lightweight_stainless_steel_casing')
+    event.recipes.gtceu.welder('frontiers:lightweight_stainless_steel_casing')
         .itemInputs('gtceu:stainless_steel_frame', '6x gtceu:stainless_steel_foil', '2x gtceu:long_stainless_steel_rod')
         .itemOutputs('4x cosmiccore:lightweight_stainless_steel_casing')
         .circuit(6)
@@ -206,19 +236,19 @@ ServerEvents.recipes(event => {
         .circuit(6)
         .EUt(GTValues.VA[GTValues.LV], 1)
         .duration(100)
-    event.recipes.gtceu.assembler('frontiers:biomana_reflective_tenbrium_casing')
+    event.recipes.gtceu.welder('frontiers:biomana_reflective_tenbrium_casing')
         .itemInputs('gtceu:titanium_frame', '3x cosmiccore:nostium_plate', '3x cosmiccore:tenbrium_plate')
         .itemOutputs('cosmiccore:biomana_reflective_tenbrium_casing')
         .circuit(6)
         .EUt(GTValues.VA[GTValues.LV], 1)
         .duration(100)
-    event.recipes.gtceu.assembler('frontiers:pale_rose_structural_casing')
+    event.recipes.gtceu.welder('frontiers:pale_rose_structural_casing')
         .itemInputs('gtceu:stainless_steel_frame', '3x cosmiccore:pale_steel_plate', '3x gtceu:rose_gold_plate')
         .itemOutputs('cosmiccore:pale_rose_structural_casing')
         .circuit(6)
         .EUt(GTValues.VA[GTValues.LV], 1)
         .duration(100)
-    event.recipes.gtceu.assembler('frontiers:verdigris_nostium_casing')
+    event.recipes.gtceu.welder('frontiers:verdigris_nostium_casing')
         .itemInputs('cosmiccore:nostium_frame', '6x cosmiccore:nostium_plate')
         .itemOutputs('cosmiccore:verdigris_nostium_casing')
         .circuit(6)
@@ -321,15 +351,15 @@ ServerEvents.recipes(event => {
         .EUt(GTValues.VA[GTValues.EV], 4)
         .duration(850)
 
-    event.shaped('cosmiccore:alloy_blasting_kiln', ['ABA', 'BCB', 'DDD'], { A: '#gtceu:circuits/ev', B: 'gtceu:double_titanium_plate', C: 'gtceu:primitive_blast_furnace', D: 'cosmiccore:refractory_structural_casing' })
+    event.shaped('cosmiccore:alloy_blasting_kiln', ['ABA', 'BCB', 'DDD'], { A: '#gtceu:circuits/iv', B: 'gtceu:double_titanium_plate', C: 'gtceu:primitive_blast_furnace', D: 'cosmiccore:refractory_structural_casing' })
     event.shaped('cosmiccore:conversion_complex', ['ABA', 'CDE', 'FGF'], { A: '#gtceu:circuits/ev', B: 'gtceu:hv_electric_piston', C: 'gtceu:hv_robot_arm', D: 'cosmiccore:lightweight_stainless_steel_casing', E: 'gtceu:hv_fluid_regulator', F: 'gtceu:kanthal_single_cable', G: 'cosmiccore:refractory_structural_casing' })
-    event.shaped('cosmiccore:fractional_condenser', ['ABA', 'BCB', 'DDD'], { A: 'gtceu:micro_processor_assembly', B: 'cosmiccore:lightweight_stainless_steel_casing', C: 'gtceu:hv_fluid_regulator', D: 'cosmiccore:refractory_structural_casing' })
+    event.shaped('cosmiccore:fractional_condenser', ['ABA', 'BCB', 'DDD'], { A: 'cosmiccore:omnia_circuit_hv', B: 'cosmiccore:lightweight_stainless_steel_casing', C: 'gtceu:hv_fluid_regulator', D: 'cosmiccore:refractory_structural_casing' })
     event.shaped('cosmiccore:steam_cracking_furnace', ['ABA', 'ACA', 'DDD'], { A: 'gtceu:cupronickel_coil_block', B: '#gtceu:circuits/ev', C: 'cosmiccore:lightweight_stainless_steel_casing', D: 'cosmiccore:refractory_structural_casing' })
     event.shaped('cosmiccore:desalter', ['ABA', 'BCB', 'DDD'], { A: 'cosmiccore:lightweight_stainless_steel_casing', B: '#gtceu:circuits/hv', C: 'gtceu:black_steel_frame', D: 'cosmiccore:refractory_structural_casing' })
     event.shaped('cosmiccore:phase_separator', ['ABA', 'BCB', 'BDB'], { A: 'cosmiccore:lightweight_stainless_steel_casing', B: 'cosmiccore:refractory_structural_casing', C: 'gtceu:black_steel_frame', D: '#gtceu:circuits/hv' })
 
 
-    event.shaped('cosmiccore:hephaestus_cauldron', ['ABA', 'ACA', 'DDD'], { A: 'gtceu:double_titanium_plate', B: '#gtceu:circuits/ev', C: 'cosmiccore:alloy_blasting_kiln', D: 'gtceu:high_temperature_smelting_casing' })
+    event.shaped('cosmiccore:hephaestus_cauldron', ['ABA', 'ACA', 'DDD'], { A: 'gtceu:double_titanium_plate', B: '#gtceu:circuits/iv', C: 'cosmiccore:alloy_blasting_kiln', D: 'gtceu:high_temperature_smelting_casing' })
     event.shapeless('cosmiccore:crafting_parallel_core', ['ae2:crafting_unit', '#gtceu:circuits/hv'])
     event.shapeless('cosmiccore:crafting_acceleration_core', ['ae2:crafting_unit', '#gtceu:circuits/hv'])
     event.shaped('cosmiccore:firmament_permit', ['ABA', 'BCB', 'ABA'], { A: 'gtceu:mv_sensor', B: '#gtceu:circuits/hv', C: 'cosmiccore:nether_permit' })
@@ -471,7 +501,8 @@ ServerEvents.recipes(event => {
         .EUt(GTValues.VA[GTValues.HV], 2)
         .duration(200)
     event.recipes.gtceu.assembler('frontiers:heat_fan')
-        .itemInputs('gtceu:stainless_steel_frame', '6x gtceu:dark_steel_plate', 'gtceu:turbine_rotor')
+        .itemInputs('gtceu:stainless_steel_frame', '6x gtceu:dark_steel_plate',
+            Ingredient.withData('gtceu:turbine_rotor', { 'gtceu:item_material': 'gtceu:steel' }))
         .itemOutputs('cosmiccore:heat_fan')
         .EUt(GTValues.VA[GTValues.MV], 2)
         .duration(250)
