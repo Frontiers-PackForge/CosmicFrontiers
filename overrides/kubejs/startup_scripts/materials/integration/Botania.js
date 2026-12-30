@@ -90,6 +90,7 @@ StartupEvents.registry('gtceu:material', event => {
 })
 
 GTCEuStartupEvents.materialModification(event => {
-    TagPrefix.ingot['setIgnored(com.gregtechceu.gtceu.api.data.chemical.material.Material,java.util.function.Supplier[])'](GTRegistries.MATERIALS.get(GTCEu.id('dawnstone')), () => Item.of('embers:dawnstone_ingot').getItem())
-    TagPrefix.plate['setIgnored(com.gregtechceu.gtceu.api.data.chemical.material.Material,java.util.function.Supplier[])'](GTRegistries.MATERIALS.get(GTCEu.id('dawnstone')), () => Item.of('embers:dawnstone_plate').getItem())
+    const dawnstone = GTRegistries.MATERIALS.get(GTCEu.id('dawnstone')).getRegistryHolder()
+    TagPrefix.ingot.setIgnored(dawnstone, 'embers:dawnstone_ingot')
+    TagPrefix.plate.setIgnored(dawnstone, 'embers:dawnstone_plate')
 })

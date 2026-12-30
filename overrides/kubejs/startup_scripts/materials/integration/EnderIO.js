@@ -22,4 +22,6 @@ StartupEvents.registry('gtceu:material', event => {
 
 GTCEuStartupEvents.materialModification(event => {
     TagPrefix.ingot['setIgnored(com.gregtechceu.gtceu.api.data.chemical.material.Material,java.util.function.Supplier[])'](GTRegistries.MATERIALS.get(GTCEu.id('dark_steel')), () => Item.of('enderio:dark_steel_ingot').getItem())
+    const darkSteel = GTRegistries.MATERIALS.get(GTCEu.id('dark_steel')).getRegistryHolder()
+    TagPrefix.ingot.setIgnored(darkSteel, 'enderio:dark_steel_ingot')
 })

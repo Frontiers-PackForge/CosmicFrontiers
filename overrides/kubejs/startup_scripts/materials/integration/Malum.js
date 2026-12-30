@@ -18,7 +18,8 @@ StartupEvents.registry('gtceu:material', event => {
 })
 
 GTCEuStartupEvents.materialModification(event => {
-    TagPrefix.block['setIgnored(com.gregtechceu.gtceu.api.data.chemical.material.Material,java.util.function.Supplier[])'](GTRegistries.MATERIALS.get(GTCEu.id('soul_stained_steel')), () => Item.of('malum:block_of_soul_stained_steel').getItem())
-    TagPrefix.plate['setIgnored(com.gregtechceu.gtceu.api.data.chemical.material.Material,java.util.function.Supplier[])'](GTRegistries.MATERIALS.get(GTCEu.id('soul_stained_steel')), () => Item.of('malum:soul_stained_steel_plating').getItem())
-    TagPrefix.ingot['setIgnored(com.gregtechceu.gtceu.api.data.chemical.material.Material,java.util.function.Supplier[])'](GTRegistries.MATERIALS.get(GTCEu.id('soul_stained_steel')), () => Item.of('malum:soul_stained_steel_ingot').getItem())
+    const soulStainedSteel = GTRegistries.MATERIALS.get(GTCEu.id('soul_stained_steel')).getRegistryHolder()
+    TagPrefix.block.setIgnoredBlock(soulStainedSteel, 'malum:block_of_soul_stained_steel')
+    TagPrefix.plate.setIgnored(soulStainedSteel, 'malum:soul_stained_steel_plating')
+    TagPrefix.ingot.setIgnored(soulStainedSteel, 'malum:soul_stained_steel_ingot')
 })

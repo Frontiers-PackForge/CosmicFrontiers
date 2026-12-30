@@ -811,12 +811,15 @@ GTCEuStartupEvents.materialModification(event => {
     magneticRunedSteelIngot.setArcSmeltingInto(runedSteelHolder)
     magneticRunedSteelIngot.setMacerateInto(runedSteelHolder)
 
-    TagPrefix.ingot['setIgnored(com.gregtechceu.gtceu.api.data.chemical.material.Material,java.util.function.Supplier[])'](GTRegistries.MATERIALS.get(GTCEu.id('andesite_alloy')), () => Item.getItem('create:andesite_alloy'))
-    TagPrefix.block['setIgnored(com.gregtechceu.gtceu.api.data.chemical.material.Material,java.util.function.Supplier[])'](GTRegistries.MATERIALS.get(GTCEu.id('andesite_alloy')), () => Item.getItem('create:andesite_alloy_block'))
-    TagPrefix.ingot['setIgnored(com.gregtechceu.gtceu.api.data.chemical.material.Material,java.util.function.Supplier[])'](GTRegistries.MATERIALS.get(GTCEu.id('industrial_iron')), () => Item.getItem('createdeco:industrial_iron_ingot'))
-    TagPrefix.block['setIgnored(com.gregtechceu.gtceu.api.data.chemical.material.Material,java.util.function.Supplier[])'](GTRegistries.MATERIALS.get(GTCEu.id('industrial_iron')), () => Item.getItem('create:industrial_iron_block'))
-    TagPrefix.gem['setIgnored(com.gregtechceu.gtceu.api.data.chemical.material.Material,java.util.function.Supplier[])'](GTRegistries.MATERIALS.get(GTCEu.id('emberite')), () => Item.getItem('embers:ember_crystal'))
-    TagPrefix.dust['setIgnored(com.gregtechceu.gtceu.api.data.chemical.material.Material,java.util.function.Supplier[])'](GTRegistries.MATERIALS.get(GTCEu.id('emberite')), () => Item.getItem('embers:ember_grit'))
+    const andesiteAlloy = GTRegistries.MATERIALS.get(GTCEu.id('andesite_alloy')).getRegistryHolder()
+    TagPrefix.ingot.setIgnored(andesiteAlloy, 'create:andesite_alloy')
+    TagPrefix.block.setIgnoredBlock(andesiteAlloy, 'create:andesite_alloy_block')
+    const industrialIron = GTRegistries.MATERIALS.get(GTCEu.id('industrial_iron')).getRegistryHolder()
+    TagPrefix.ingot.setIgnored(industrialIron, 'createdeco:industrial_iron_ingot')
+    TagPrefix.block.setIgnoredBlock(industrialIron, 'create:industrial_iron_block')
+    const emberite = GTRegistries.MATERIALS.get(GTCEu.id('emberite')).getRegistryHolder()
+    TagPrefix.gem.setIgnored(emberite, 'embers:ember_crystal')
+    TagPrefix.dust.setIgnored(emberite, 'embers:ember_grit')
 })
 
 StartupEvents.postInit(event => {
