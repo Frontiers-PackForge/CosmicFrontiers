@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "cosmiccore:vibrant_alloy_block"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "enderio:blocks/vibrant_alloy_block"
+}

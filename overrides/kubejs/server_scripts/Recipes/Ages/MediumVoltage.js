@@ -1,4 +1,11 @@
 ServerEvents.recipes(event => {
+    event.recipes.gtceu.mixer('frontiers:vibrant_alloy_dust')
+        .itemInputs('cosmiccore:energetic_aluminium_dust', 'gtceu:zanite_dust', 'gtceu:ender_pearl_dust')
+        .itemOutputs('3x cosmiccore:vibrant_alloy_dust')
+        .circuit(3)
+        .duration(200)
+        .EUt(GTValues.VA[GTValues.MV], 1)
+
     event.replaceInput({ output: 'gtceu:mv_cutter' }, 'gtceu:vanadium_steel_buzz_saw_blade', 'gtceu:cobalt_brass_buzz_saw_blade')
 
     event.replaceInput(
@@ -180,6 +187,16 @@ ServerEvents.recipes(event => {
         .inputFluids('500x gtceu:soulresin', '250x gtceu:cinderwax', '250x gtceu:polyethylene')
         .outputFluids('1000x cosmiccore:rain_sealant')
         .EUt(GTValues.V[GTValues.MV], 1)
+        .duration(200)
+    event.recipes.gtceu.alloy_smelter('frontiers:soularium_ingot')
+        .itemInputs('gtceu:soulresin_dust', 'gtceu:rose_gold_dust')
+        .itemOutputs('enderio:soularium_ingot')
+        .EUt(GTValues.VA[GTValues.MV], 1)
+        .duration(200)
+    event.recipes.gtceu.alloy_smelter('frontiers:whisperglass')
+        .itemInputs('enderio:soularium_ingot', 'minecraft:glass')
+        .itemOutputs('cognition:whisperglass')
+        .EUt(GTValues.VA[GTValues.MV], 1)
         .duration(200)
     event.recipes.gtceu.canner('frontiers:rain_sealant_spray_can')
         .itemInputs('gtceu:empty_spray_can')

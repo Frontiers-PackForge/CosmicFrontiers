@@ -454,43 +454,36 @@ ServerEvents.recipes(event => {
         .duration(8)
         .EUt(-GTValues.V[GTValues.LV])
 
+    event.recipes.gtceu.macerator('frontiers:enderio/ender_crystal')
+        .itemInputs('#c:gems/ender_crystal')
+        .itemOutputs('enderio:ender_crystal_powder')
+        .duration(200)
+        .EUt(16)
 
 
+    event.recipes.gtceu.macerator('frontiers:enderio/pulsating_crystal')
+        .itemInputs('#c:gems/pulsating_crystal')
+        .itemOutputs('enderio:pulsating_powder')
+        .duration(200)
+        .EUt(16)
 
+    event.recipes.gtceu.macerator('frontiers:enderio/vibrant_crystal')
+        .itemInputs('#c:gems/vibrant_crystal')
+        .itemOutputs('enderio:vibrant_powder')
+        .duration(200)
+        .EUt(16)
 
+    event.recipes.gtceu.macerator('frontiers:enderio/soularium')
+        .itemInputs('#c:ingots/soularium')
+        .itemOutputs('enderio:soul_powder')
+        .duration(200)
+        .EUt(16)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+    event.recipes.gtceu.macerator('frontiers:enderio/prescient_crystal')
+        .itemInputs('#c:gems/prescient_crystal')
+        .itemOutputs('enderio:prescient_powder')
+        .duration(200)
+        .EUt(16)
 
     event.recipes.gtceu.macerator('frontiers:cannon_powder')
         .itemInputs('mynethersdelight:powder_cannon')

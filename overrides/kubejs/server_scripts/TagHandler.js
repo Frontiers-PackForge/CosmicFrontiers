@@ -53,6 +53,17 @@ ServerEvents.tags('item', event => {
     strip('c:ingots/silver', 'embers:silver_ingot', 'occultism:silver_ingot')
     strip('c:ingots/zinc', 'create:zinc_ingot')
     strip('c:ingots/lead', 'embers:lead_ingot')
+    const enderAlloys = [['energetic_alloy', 'energetic_aluminium'], ['vibrant_alloy', 'vibrant_alloy']]
+    const materialTypes = [['ingot', 'ingots'], ['nugget', 'nuggets'], ['block', 'storage_blocks']]
+    enderAlloys.forEach(([source, target]) => {
+        materialTypes.forEach(([form, tag]) => {
+            const oldItem = 'enderio:' + source + '_' + form
+            const newItem = 'cosmiccore:' + target + '_' + form
+            strip('c:' + tag, oldItem)
+            strip('c:' + tag + '/' + source, oldItem)
+            event.add('c:' + tag + '/' + source, newItem)
+        })
+    })
 })
 
 ServerEvents.tags('item', event => {
